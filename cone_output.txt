@@ -1,0 +1,6 @@
+2x2  T=2  q=3: 160 coefficients, max input sites saved 0, omitted gates summed 24
+4x4  T=1  q=2: 1046 coefficients, max input sites saved 0, omitted gates summed 63
+4x4  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 16
+2x8  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 34
+2x10  T=1  q=3: 288 coefficients, max input sites saved 8, omitted gates summed 70
+All exact cone, overlap, prefix and discrepancy tests passed.
