@@ -1,0 +1,9 @@
+Degrees 0 to 3 and positive lifted history weights at t = 1 / 4096
+star q 2 histories 512 independent route pairs 0 passed
+alternating star and chain, 24 rounds, relative error below 0.001
+star q 3 histories 512 independent route pairs 0 passed
+alternating star and chain, 24 rounds, relative error below 0.001
+square q 2 histories 512 independent route pairs 0 passed
+square q 3 histories 512 independent route pairs 0 passed
+chain q 2 histories 2048 independent route pairs 1 passed
+chain q 3 histories 2048 independent route pairs 1 passed
