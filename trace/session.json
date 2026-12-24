@@ -1,0 +1,760 @@
+{
+  "problem": "PC-2100",
+  "source": "Codex session excerpts",
+  "events": [
+    {
+      "time_utc": "2026-12-23T10:32:23.083Z",
+      "speaker": "user",
+      "event": "research prompt",
+      "text": "So nun kommt ein einmaliger Sonderauftrag - mache hier weiter mit der Forschung […]"
+    },
+    {
+      "time_utc": "2026-12-23T11:35:06.509Z",
+      "speaker": "user",
+      "event": "research prompt",
+      "text": "Für den Sonderlauf jetzt gerade ein Hinweis: du darfst, wenn du denkst es ist sinnvoll und möglich auch mehr als ein Problem gleichzeitig bearbeiten"
+    },
+    {
+      "time_utc": "2026-12-23T16:24:02.079Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1889",
+      "input": "await eval(load('shortprob'))(2100,3844,90219,13389)\nawait eval(load(\"issuecounts\"))([2100,3844,90219,13389])",
+      "returned_utc": "2026-12-23T16:24:02.962Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:24:19.156Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1892",
+      "input": "await eval(load('s'))(\"python3 - <<'PY'\\nimport json\\nfor x in json.load(open('founding.json'))['problems']:\\n if x['no']==2100:print(str(x)[:4700])\\nPY\",1400)\nlet r=await tools.web__run({search_query:[{q:'\"anticoncentration\" \"brickwork\" higher dimensions 2D 2026 logarithmic depth all graphs proof anti-concentration 2026 arXiv'},{q:'\"anti-concentrate\" 2D random circuits log depth 2026 2-designs proof random unitary multidimensional lattice'}],response_length:'short'});text(r.slice(0,2500))",
+      "returned_utc": "2026-12-23T16:24:20.245Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:27:07.939Z",
+      "speaker": "hmf_review",
+      "event": "commentary",
+      "ref": "hmf_review.748",
+      "text": "Ich prüfe die offene Frage zur Antikonzentration auf dem zweidimensionalen Gitter. Zuerst gleiche ich das genaue Schaltmuster mit den bisherigen Ergebnissen ab. Dann untersuche ich, ob sich der zusätzliche Logarithmus im Beweis vermeiden lässt."
+    },
+    {
+      "time_utc": "2026-12-23T16:27:08.831Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.749",
+      "input": "await eval(load('pcx'))('python3 show.py 2100',2600)\nlet r=await tools.mcp__codex_apps__github_search_issues({query:\"repo:OpenRSI-Foundation/physics-commons \\\"PC-2100\\\"\"})\ntext(r.structuredContent?.issues?.map(x=>[x.title,x.display_url,x.body?.slice(0,1700)]))",
+      "returned_utc": "2026-12-23T16:27:09.850Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:27:20.533Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1902",
+      "input": "text((await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/2612.34759'},{ref_id:'https://openrsi.foundation/openrsi-physics/join.txt'}],response_length:'short'})).slice(0,5100));await eval(load('issuecounts'))([2100,13389,90219,3844])",
+      "returned_utc": "2026-12-23T16:27:22.284Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:27:29.544Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.750",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2011.12277',pattern:'biased'},{ref_id:'https://arxiv.org/pdf/2510.23719',pattern:'brickwork'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:27:30.378Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:27:35.731Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1903",
+      "input": "await eval(load('s'))(\"python3 - <<'PY'\\nimport json\\nfor x in json.load(open('founding.json'))['problems']:\\n if x['no']==2100: print(str(x)[:5200])\\nPY\",1700);text((await tools.web__run({find:[{ref_id:'https://arxiv.org/html/2612.34759v1',pattern:'dimension'},{ref_id:'https://openrsi.foundation/openrsi-physics/join.txt',pattern:'confirmation'}],response_length:'short'})).slice(0,3200))",
+      "returned_utc": "2026-12-23T16:27:37.537Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:29:19.297Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.900",
+      "input": "text((await tools.exec_command({cmd:`mktemp -d /work/pc2100light; ls -d /work/*2100*; python3 -B - <<'PY'\nimport json\na=json.load(open('/work/physics-special/founding.json'))\nprint([x for x in a['problems'] if x['no']==2100])\nPY\nls problems | grep 2100` })).output)\nfor (const q of [\"PC-2100\",\"PC-002100\"]){let p=await tools.mcp__codex_apps__github_search_issues({query:q,repository_full_name:\"OpenRSI-Foundation/physics-commons\"});text(p.structuredContent?.issues?.map(x=>[x.title,x.issue_number]))}",
+      "returned_utc": "2026-12-23T16:29:20.772Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:29:25.669Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.901",
+      "input": "let r=await tools.web__run({find:[{ref_id:'https://openrsi.foundation/openrsi-physics/join.txt',pattern:'lean'},{ref_id:\"https://arxiv.org/pdf/2011.12277\",pattern:\"collision probability\"},{ref_id:'https://arxiv.org/pdf/2510.23719',pattern:'two-dimensional'}],response_length:'short'});text(r)\nlet p=await tools.mcp__codex_apps__github_search_issues({query:'\"PC-2100\" in:title',repository_full_name:\"OpenRSI-Foundation/physics-commons\"});text(p.structuredContent)",
+      "returned_utc": "2026-12-23T16:29:27.618Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:29:45.513Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1914",
+      "input": "text(await tools.exec_command({cmd:`mkdir -p problems/PC-2100 && cp -R problems/PC-420/LICENSE{.md,S} problems/PC-2100/`}))",
+      "returned_utc": "2026-12-23T16:29:45.560Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:30:50.910Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1916",
+      "input": "await eval(load('put'))(\"problems/PC-2100/proof.md\",String.raw`# Anticoncentration by localizing surviving disagreements\n\n## 1. Statement\n\nLet $G=(V,E)$ be connected, $|V|=n\\ge2$, and assume a uniform ball bound\n$|B(v,r)|\\le A(1+r)^d$ in graph distance. One round consists of at most $h$ matchings of edges of $G$, together covering every edge at least once. Allow different deterministic rounds. Every scheduled gate is an independent Haar unitary on the two sites of local dimension $q\\ge2$. Use a pure product input and a product measurement in orthonormal bases. For $T$ complete rounds let $Z$ be the expected collision probability and $Z_H=2/(q^n+1)$.\n\nThere are constants $C,c>0$ depending only on $A,d,h$ such that\n\n$$\n             0\\le Z/Z_H-1\\le e^{-cT}\n             \\qquad(T\\ge C\\log(2n)).                              \\tag{1}\n$$\n\nIn particular this includes the even square torus in PC-2100, with the two horizontal matchings followed by the two vertical matchings, every gate present. The depth for relative excess at most $\\varepsilon\\in(0,1]$ is $O(\\log(n/\\varepsilon))$. All logarithms are natural. Constants need not be sharp.\n\nThe main step is to charge only for the locations of a separated set of *surviving* disagreements. Their backward cones have volume polynomial in time per location. A cut through these cones can then be specified far more cheaply than an arbitrary configuration on the original graph.\n\n## 2. Positive spin expansion\n\nUse the normalized Hilbert–Schmidt product $q^{-2}\\operatorname{Tr}(X^\\dagger Y)$ on the two copies of one site, tensorized across sites. The spin vectors are identity $I$ and copy swap $F$, of norm one with overlap $1/q$. Call them 0 and 1. For a one-site pure input $\\rho$ and a measurement basis $(b_j)$ take\n$X=q^2\\rho^{\\otimes2}$ and $Y=q\\sum_j(|b_j\\rangle\\langle b_j|)^{\\otimes2}$.\nThe product input evolved by the averaged two-copy gates and paired with the product output gives $q^n Z$. Both local vectors have overlap one with each spin. They may both be replaced by\n$$\n                 W=\\frac{q}{q+1}(I+F).\n$$\nIndeed, a one-site Haar twirl is the orthogonal projection onto their spin span, and on each site it can be absorbed at the first or last incident Haar gate by invariance. Every site is touched.\n\nThe two-site twirl is the orthogonal projection onto the span of $II,FF$ by the two-copy Haar identity. It leaves equal spins unchanged and sends either unequal pair to $q(II+FF)/(q^2+1)$ by solving the two overlap equations. Equivalently, on disagreement choose either common spin fairly, flip exactly one site and pay the factor\n$\\alpha=2q/(q^2+1)\\le4/5$. This is the walk of [Dalzell, Hunter-Jones and Brandão, Appendix B](https://arxiv.org/abs/2011.12277).\n\nWrite $a_\\sigma$ for the final nonnegative coefficients obtained from $W^{\\otimes n}$. Their sum is $q^n Z$. Pairing with either constant spin word always gives one by self-adjointness. Thus, with $|\\sigma|$ the number of ones,\n\n$$\n Z/Z_H-1=\\frac12\\sum_\\sigma a_\\sigma\n         (1-q^{-|\\sigma|})(1-q^{-(n-|\\sigma|)}).                  \\tag{2}\n$$\n\nIt suffices to bound the total coefficient of nonconstant words. Further independent two-site Haar gates can only decrease the sum of coefficients.\n\n## 3. Witnesses and exterior components\n\nGive each edge a fixed representative endpoint. For a nonconstant final word, consider the edges with different endpoint spins. Greedily choose a maximal set of these edges whose representatives have pairwise distances greater than $2hT+4$. Denote the number chosen by $k\\ge1$. There are at most $|E|^k$ choices.\n\nFix a choice. Let $S_0$ be the union of balls of radius $2hT+5$ around the representatives. By maximality every differing edge has both endpoints in $S_0$. Enlarge $S_0$ to $S$ by adjoining those whole components of $G[V\\setminus S_0]$ in which all vertices have distance at most $hT$ from $S_0$. Any component left outside $S$ has a vertex at distance greater than $hT$ from $S$. Indeed paths to an added component must first meet $S_0$. We have\n$$\n          |B(S,hT)|\\le k A(4hT+6)^d .                              \\tag{3}\n$$\nThis filling step is useful when the graph has many small branches.\n\nOutside $S$ the word is constant on each remaining component. Denote such an assignment by $\\beta$. For each $\\beta$ we upper bound the sum of coefficients by requiring only the $k$ witness disagreements inside $S$ and replacing the exterior equality indicator by the product of overlaps with the prescribed spins $\\beta$. This replacement costs one on a match and $1/q$ on a mismatch. All terms are nonnegative. Inside $S$ the test is still on the actual **coefficients** in the spin basis. It is the linear functional that takes value one on words realizing every witness and zero on the others. No additional sum over individual final words will be needed.\n\n## 4. Reduction to the cone\n\nTrace active wires backwards starting from $S$. At any gate with at least one active output, keep both inputs active. At a gate with neither output active, omit the gate and keep neither input. Idle wires retain their status. The active sets contain $S$, are nested and lie in $B(S,hT)$. Two inactive outputs at a gate have the same prescribed spin, since the sites are adjacent outside $S$. Their tensor test passes backwards unchanged through the gate. This applies independently of the functional on the active sites.\n\nConsequently the relaxed sum can be computed exactly by the following forward contraction.\n\n1. Initialize each active input with $W$. Every inactive input already pairs to one with its prescribed test.\n2. Apply the ordinary positive spin rule at each kept gate. If one output leaves the cone, contract it with its prescribed spin, paying $1/q$ for a mismatch.\n3. At the end keep only paths with all chosen witness edges unequal.\n\nFor accounting, extend every slice to all vertices by putting $\\beta$ on the inactive sites. Charge one change for each real flip at a gate and one **additional** change if a leaving site must be changed to its prescribed spin. Each charge costs at most $e^{-\\gamma}$, where $\\gamma=\\log(5/4)$, apart from the probabilities of the fair choices. An omitted gate sees two equal virtual spins throughout.\n\nAt any fixed cut the sum of weights reaching one specified active word is at most one. Pair that cut with the same product of spin vectors. Its own overlap is one and all other overlaps are nonnegative. Move the test back to the inputs. Restore each removed test spin at its wire, use the self-adjoint gate rule and finally pair with the input $W$ at each site. Restoration preserves the sum of coefficients, the gate rule does not increase it, and the final overlaps are one. This proves the prefix bound, including for a cut at time zero.`)",
+      "returned_utc": "2026-12-23T16:30:50.950Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T16:30:57.536Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.1918",
+      "text": "Die unabhängige Prüfung bestätigt den entscheidenden Schritt für den Rand des Gitters. Der Ansatz reicht auch für andere zusammenhängende Gitter, wenn die Zahl der erreichbaren Orte mit der Entfernung höchstens polynomial wächst. Das offizielle Lean-Paket für PC‑2100 war beim Abruf mit HTTP 401 gesperrt. Ich kennzeichne den Beitrag deshalb ausdrücklich als schriftlichen Beweisvorschlag."
+    },
+    {
+      "time_utc": "2026-12-23T16:31:04.156Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.903",
+      "input": "store(\"cwd2100\",\"/work/pc2100light\")\ntext(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:String.raw`cat > check_cone.py <<'PY'\n\"\"\"Finite exact checks for the two-dimensional light-cone reduction.\n\nPython 3 standard library only. Integer weights have a common denominator\nat each stage. The direct computation and the reduced computation use\ndifferent initializations and different update loops. No random sampling.\n\"\"\"\nfrom collections import defaultdict\nfrom fractions import Fraction\n\n\ndef rounds(h, w, t):\n    \"\"\"Even matching, odd matching along each axis of a periodic grid.\"\"\"\n    assert min(h, w, t) > 0 and h % 2 == w % 2 == 0\n    layers = []\n    for dy, dx in ((0, 1), (1, 0)):\n        for phase in (0, 1):\n            pairs = []\n            for y in range(h):\n                for x in range(w):\n                    if (y * dy + x * dx) % 2 == phase:\n                        i = w * y + x\n                        j = w * ((y + dy) % h) + (x + dx) % w\n                        pairs.append((i, j))\n            assert sorted(i for edge in pairs for i in edge) == list(range(h*w))\n            layers.append(pairs)\n    return layers * t\n\n\ndef direct(n, q, layers):\n    \"\"\"Full sweep. Sum the first perfect matching with G inputs analytically.\"\"\"\n    first = layers[0]\n    # (q/(q+1))^2 (1+2q/(q^2+1)) = q^2/(q^2+1) per equal pair.\n    states = {0: q**n}\n    denom = (q*q+1)**len(first)\n    for i, j in first:\n        pair = (1 << i) | (1 << j)\n        states.update({bits | pair: weight for bits, weight in states.items()})\n    for layer in layers[1:]:\n        for i, j in layer:\n            updated = defaultdict(int)\n            pair = (1 << i) | (1 << j)\n            for bits, weight in states.items():\n                if bits & pair in (0, pair):\n                    updated[bits] += weight * (q*q+1)\n                else:\n                    updated[bits | pair] += weight*q\n                    updated[bits & ~pair] += weight*q\n            states = updated\n            denom *= q*q+1\n    # Invariant overlaps with each uniform spin and the excess over Haar.\n    counts = [0]*(n+1)\n    for bits, weight in states.items():\n        counts[bin(bits).count('1')] += weight\n    assert sum(c*q**a for a, c in enumerate(counts)) == denom*q**n\n    assert sum(c*q**(n-a) for a, c in enumerate(counts)) == denom*q**n\n    excess = sum(c*(q**a-1)*(q**(n-a)-1) for a, c in enumerate(counts))\n    assert excess == (q**n+1)*sum(counts) - 2*denom*q**n\n    return states, denom\n\n\ndef submasks(mask):\n    while True:\n        yield mask\n        if not mask:\n            break\n        mask = (mask-1) & mask\n\n\ndef reduced(n, q, layers, core, beta):\n    \"\"\"Cone only. Keep exact core coordinates, test other outputs by beta.\"\"\"\n    assert not core & beta\n    active = core\n    program = []\n    for layer in reversed(layers):\n        kept = []\n        for i, j in layer:\n            a, b = 1 << i, 1 << j\n            if active & (a | b):\n                dropped = (a | b) & ~active\n                kept.append((a, b, dropped))\n                active |= a | b\n            else:\n                assert bool(beta & a) == bool(beta & b)\n        program.append(kept)\n    width = bin(active).count('1')\n    # Directly enumerate all G configurations in the cone.\n    # The inactive bits remain set to their prescribed exterior values.\n    states = {x | (beta & ~active): (q**width, 0) for x in submasks(active)}\n    denom = (q+1)**width\n    for kept in reversed(program):\n        for a, b, dropped in kept:\n            assert active & a and active & b\n            nxt = {}\n            for x, (weight, cost) in states.items():\n                mismatch = bool(x & a) != bool(x & b)\n                for flip in ((a, b) if mismatch else (0,)):\n                    y = x ^ flip\n                    assert bool(y & a) == bool(y & b)\n                    wrong = (y ^ beta) & dropped\n                    y ^= wrong\n                    # A mismatch flips one site. Resetting a removed spin to\n                    # beta accounts for the second possible charged event.\n                    assert bin(x ^ y).count('1') <= int(mismatch)+int(bool(wrong))\n                    factor = q if mismatch else q*q+1\n                    if dropped and not wrong:\n                        factor *= q\n                    old, least = nxt.get(y, (0, cost+int(mismatch)))\n                    nxt[y] = old+weight*factor, min(least, cost+int(mismatch))\n            states = nxt\n            denom *= q*q+1\n            if dropped:\n                denom *= q\n            active &= ~dropped\n        assert all(mass <= denom for mass, _ in states.values())\n    assert active == core\n    result = {}\n    for y, (weight, cost) in states.items():\n        assert y & ~active == beta\n        # A surviving discrepancy with both endpoints in the core requires\n        # at least one true mismatch per round, excluding boundary penalties.\n        if any((core >> i) & (core >> j) & ((y >> i) ^ (y >> j)) & 1\n               for layer in layers[:4] for i, j in layer):\n            assert cost >= len(layers)//4\n        result[y & active] = Fraction(weight, denom)\n    saved = n*len(layers)//2 - sum(map(len, program))\n    return result, width, saved\n\n\ndef check(h, w, t, q, cases):\n    n = h*w\n    schedule = rounds(h, w, t)\n    full, denom = direct(n, q, schedule)\n    tested = saved = 0\n    widths = []\n    for core, beta in cases:\n        cone, width, omitted = reduced(n, q, schedule, core, beta)\n        widths.append(width)\n        saved += omitted\n        # Directly test the full coefficients, multiplying by q^(-distance)\n        # on exterior sites only. Include core patterns with zero weight.\n        reference = defaultdict(int)\n        exact = defaultdict(int)\n        for bits, weight in full.items():\n            distance = bin((bits ^ beta) & ~core).count('1')\n            reference[bits & core] += weight*q**(n-distance)\n            if distance == 0:\n                exact[bits & core] += weight\n        for pattern in submasks(core):\n            value = cone.get(pattern, Fraction(0))\n            assert Fraction(exact[pattern], denom) <= value\n            assert value == Fraction(reference[pattern], denom*q**n)\n            tested += 1\n    print(f\"{h}x{w}  T={t}  q={q}: {tested} coefficients, \"\n          f\"max input sites saved {n-min(widths)}, omitted gates summed {saved}\")\n\n\ndef columns(h, w, cols):\n    return sum(1 << (y*w+x) for y in range(h) for x in cols)\n\n\ndef tests():\n    # Exhaust all 2x2 cores and admissible exterior tests.\n    schedule = rounds(2, 2, 1)\n    cases = []\n    for core in range(1, 16):\n        for beta in submasks(15 ^ core):\n            if all((core & ((1 << i) | (1 << j))) or\n                   ((beta >> i) & 1) == ((beta >> j) & 1)\n                   for layer in schedule for i, j in layer):\n                cases.append((core, beta))\n    check(2, 2, 2, 3, cases)\n    # Both constant and nonconstant exterior tests on larger tori.\n    check(4, 4, 1, 2, [\n        (1, 0), (3, 0), (0x0033, 0xffcc), (0x5555, 0x2222),\n        (0x0f0f, 0xf000), (0x9999, 0x6666), (0x3333, 0)])\n    check(2, 8, 2, 2, [\n        (columns(2, 8, [0, 1]), 0),\n        (columns(2, 8, [1, 2, 5, 6]), columns(2, 8, [3, 4]))])\n    check(2, 10, 1, 3, [\n        (columns(2, 10, [2, 3]), 0),\n        (columns(2, 10, [2, 7]), columns(2, 10, [3, 4, 5, 6])),\n        (columns(2, 10, [1, 2, 6, 7]), columns(2, 10, [0, 8, 9]))])\n    print(\"All exact cone, overlap, prefix and discrepancy tests passed.\")\n\n\nif __name__ == \"__main__\":\n    if not __debug__:\n        raise RuntimeError(\"Run without -O so assertions are active.\")\n    tests()\nPY\npython3 -I -B check_cone.py`,yield_time_ms:1000}))",
+      "returned_utc": "2026-12-23T16:31:04.245Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":1,\"output\":\"Traceback (most recent call last):\\n  File \\\"/work/pc2100light/check_cone.py\\\", line 189, in <module>\\n    tests()\\n  File \\\"/work/pc2100light/check_cone.py\\\", line 171, in tests\\n    check(2, 2, 2, 3, cases)\\n  File \\\"/work/pc2100light/check_cone.py\\\", line 150, in check\\n    assert Fraction(exact[pattern], denom) <= value\\nAssertionError\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:11.377Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.904",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\ns=open(\"check_cone.py\").read().replace(\"assert Fraction(exact[pattern], denom) <= value\",\"assert Fraction(exact[pattern], denom) <= value, (core,beta,pattern,value,Fraction(exact[pattern], denom),cone)\").replace(\"assert value == Fraction(reference[pattern], denom*q**n)\", \"assert value == Fraction(reference[pattern], denom*q**n), (core,beta,pattern,value,Fraction(reference[pattern],denom*q**n))\")\nexec(s)\nPY`}))",
+      "returned_utc": "2026-12-23T16:31:11.429Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":1,\"output\":\"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 2, in <module>\\n  File \\\"<string>\\\", line 189, in <module>\\n  File \\\"<string>\\\", line 171, in tests\\n  File \\\"<string>\\\", line 150, in check\\nAssertionError: (1, 14, 1, Fraction(3733857, 8000000), Fraction(12334599, 12500000), {1: Fraction(3733857, 8000000), 0: Fraction(142179, 8000000)})\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:20.231Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.905",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\ns=open(\"check_cone.py\").read().split('if __name__')[0].replace('for kept in reversed(program):','print(program)\\\\n    for kept in reversed(program):').replace('active &= ~dropped','active &= ~dropped\\\\n            print((a,b,dropped),float(sum(m for m,e in states.values())/denom),[(x,round(z/denom,4)) for x,(z,e) in states.items()])')\nexec(s)\nL=rounds(2,2,2)\nprint(reduced(4,3,L,1,14))\nprint(direct(4,3,L))\nPY`}))",
+      "returned_utc": "2026-12-23T16:31:20.284Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"[[(4, 1, 4)], [(1, 4, 0)], [(2, 1, 2), (8, 4, 8)], [(1, 2, 0), (4, 8, 0)], [(4, 1, 0), (8, 2, 0)], [(1, 4, 0), (2, 8, 0)], [(2, 1, 0), (8, 4, 0)], [(1, 2, 0), (4, 8, 0)]]\\n(1, 2, 0) 1.45546875 [(15, 0.4113), (12, 0.4113), (8, 0.3164), (0, 0.3164)]\\n(4, 8, 0) 1.32890625 [(15, 0.4113), (12, 0.5062), (0, 0.4113)]\\n(2, 1, 0) 1.32890625 [(15, 0.4113), (12, 0.5062), (0, 0.4113)]\\n(8, 4, 0) 1.32890625 [(15, 0.4113), (12, 0.5062), (0, 0.4113)]\\n(1, 4, 0) 1.12640625 [(15, 0.4113), (13, 0.1519), (8, 0.1519), (0, 0.4113)]\\n(2, 8, 0) 1.00490625 [(15, 0.4569), (5, 0.0456), (10, 0.0456), (0, 0.4569)]\\n(4, 1, 0) 1.00490625 [(15, 0.4569), (5, 0.0456), (10, 0.0456), (0, 0.4569)]\\n(8, 2, 0) 1.00490625 [(15, 0.4569), (5, 0.0456), (10, 0.0456), (0, 0.4569)]\\n(1, 2, 0) 0.96845625 [(15, 0.4569), (4, 0.0137), (7, 0.0137), (11, 0.0137), (8, 0.0137), (0, 0.4569)]\\n(4, 8, 0) 0.94658625 [(15, 0.4651), (0, 0.4651), (12, 0.0082), (3, 0.0082)]\\n(2, 1, 2) 0.6310575 [(15, 0.4651), (2, 0.155), (14, 0.0027), (3, 0.0082)]\\n(8, 4, 8) 0.52223625 [(15, 0.4651), (10, 0.0517), (14, 0.0027), (11, 0.0027)]\\n(1, 4, 0) 0.52004925 [(15, 0.4667), (10, 0.0533)]\\n(4, 1, 4) 0.4845045 [(15, 0.4667), (14, 0.0178)]\\n({1: Fraction(3733857, 8000000), 0: Fraction(142179, 8000000)}, 4, 2)\\n(defaultdict(<class 'int'>, {0: 9867679200000000, 15: 9867679200000000, 5: 47239200000000, 10: 47239200000000}), 10000000000000000)\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:23.933Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1919",
+      "input": "store('tail2100',String.raw`\n## 5. Two deterministic bounds on paths\n\nFor a successful cone path let $M_s$ be the number of charges still to come after $s$ rounds, and $m_s$ the number of differing edges of the extended word at that time. With $\\Delta$ the maximum degree,\n\n$$\n        M_s\\ge k(T-s),\\qquad m_s\\le\\Delta(M_s-M_{s+1})\n                 \\quad(0\\le s<T).                                \\tag{4}\n$$\n\nFor the first bound, follow a witness backwards, maintaining a pair of adjacent, active, differently colored sites. At an earlier layer, if the two sites have the same colors on their inputs as on their outputs, retain the edge. Otherwise a site changed at a kept gate with unequal inputs. Use that gate's input edge as the new witness, with both inputs active. This procedure never encounters a virtual change on the two outputs being followed. A layer matching permits this update even if both endpoints change. If no update occurred during a whole round, the same edge would have remained unequal across the gate which covers it, impossible since the two outputs there would be equal. Thus each round contains a real flip for that route. Each step stays within one further edge of the previous pair, so distinct routes stay in disjoint balls of radius $hT+1$ about their representatives. This proves the first inequality.\n\nFor the second bound, each differing edge at the start of the round must have at least one endpoint change in the round. Otherwise at its scheduled gate the unequal spins would have to survive unchanged. Neither the genuine gate rule nor the equal virtual inputs of an omitted gate allow this. Here one must count changes to the prescribed spin at a removal, even when the real gate did not flip that wire. Each charge covers at most $\\Delta$ initial edges.\n\n## 6. A cut with few differing edges\n\nPut $V_T=\\max_v |B(v,4hT+5)|$ and $L_T=\\log(2+\\Delta V_T)$. The number of active input sites is at most $kV_T$, so $M_0\\le 2hTkV_T$. For any fixed $\\delta>0$ and all sufficiently large $T$, each successful path has a cut $0\\le s\\le\\lfloor T/2\\rfloor$ with\n$$\n                         m_s L_T\\le\\delta M_s.                     \\tag{5}\n$$\nOtherwise (4) gives\n$M_s\\ge (1+\\delta/(\\Delta L_T))M_{s+1}$ throughout that range. Iteration over the first $\\lfloor T/2\\rfloor$ steps would imply\n$$\n        2hTkV_T\\ge M_0\\ge \\frac{kT}{2}\n        (1+\\delta/(\\Delta L_T))^{\\lfloor T/2\\rfloor}.\n$$\nThis fails for large $T$ since $L_T=O(\\log(2+T))$ and $\\Delta$ is uniformly bounded. More generally the same proof works with a uniform growth envelope having $\\log V_T=o(\\sqrt T)$ and uniformly bounded degree. Constants then depend on that envelope.\n\n## 7. Summing the paths\n\nFor fixed witness set and cut $s$, there are at most\n$$\n                         2\\binom{\\Delta k V_T}{m}\n$$\npairs of exterior assignment and active word with $m_s=m$. Indeed only edges meeting the cone can differ. The full extended word is determined by the list of differing edges and one reference bit, by connectivity. Each exterior component has a vertex permanently outside the cone by §3. Its bit in the full word determines the prescribed spin throughout that component. Thus the count already includes **all** exterior assignments, even if some of their sites are still active at the cut.\n\nChoose $\\delta=\\gamma/4$. Overcount a successful path once for each early cut satisfying (5). For a fixed cut, assignment and active word, the prefix bound is one. Among continuations satisfying the witness condition and (5), the sum of fair-choice probabilities is at most one. Under these restrictions the remaining weight factor is bounded by\n$$\n     e^{-\\gamma M_s}\\le e^{-\\gamma kT/4}\\,e^{-2m_s L_T}\n$$\nby (4) and (5). Those restrictions depend only on the cut word, the assignment and the continuation. Summing over the words and assignments therefore costs at most\n$$\n 2 e^{-\\gamma kT/4}(1+e^{-2L_T})^{\\Delta k V_T}\n \\le 2 e^{-\\gamma kT/4+k}.\n$$\n\nNow (2), the cut count and the choice of witnesses imply\n$$\n        Z/Z_H-1\\le (1+T)\\sum_{k\\ge1}\n                     (e|E|e^{-\\gamma T/4})^k.                     \\tag{6}\n$$\nSince $|E|\\le\\Delta n/2$, increasing $C$ in (1) makes the base at most $e^{-\\gamma T/8}$ and absorbs the remaining polynomial factor into the exponential. This proves (1).\n\nThe regular-connectivity hypothesis in the general question of PC-2100 does not give deterministic coverage in each round. The independent random choice of a whole matching in [Liu's example](https://github.com/OpenRSI-Foundation/physics-commons/issues/303) lies outside the theorem. No conditioning on a rare schedule is used here.\n`)\ntext(await tools.apply_patch('*** Begin Patch\\n*** Update File: problems/PC-2100/proof.md\\n@@\\n '+(await tools.exec_command({cmd:\"tail -1 problems/PC-2100/proof.md\"})).output.trim()+'\\n'+load('tail2100').trimEnd().split('\\n').map(l=>'+'+l).join('\\n')+'\\n*** End Patch'))",
+      "returned_utc": "2026-12-23T16:31:23.989Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:24.614Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.906",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\np='check_cone.py'\ns=open(p).read().replace('def submasks(mask):','def submasks(full):\\\\n    mask = full').replace('mask = (mask-1) & mask','mask = (mask-1) & full')\nopen(p,'w').write(s)\nPY\ntime python3 -I -B check_cone.py`,yield_time_ms:1000}))",
+      "returned_utc": "2026-12-23T16:31:25.779Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"session_id\":\"[redacted]\",\"output\":\"\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:29.746Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.907",
+      "input": "text(await tools.write_stdin({session_id:\"[redacted]\",chars:\"\",yield_time_ms:1000}))",
+      "returned_utc": "2026-12-23T16:31:29.754Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:33.174Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.757",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/proof.md; ls -la problems/PC-2100/\"})).output)",
+      "returned_utc": "2026-12-23T16:31:33.222Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:33.482Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.908",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\ns=open('check_cone.py').read().replace('width = bin(active).count(\\\\'1\\\\')','width = bin(active).count(\\\\'1\\\\')\\\\n    print(n,bin(core),width)')\nexec(s)\nPY`}))",
+      "returned_utc": "2026-12-23T16:31:38.512Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"4 0b1 4\\n4 0b1 4\\n4 0b10 4\\n4 0b10 4\\n4 0b11 4\\n4 0b11 4\\n4 0b100 4\\n4 0b100 4\\n4 0b101 4\\n4 0b101 4\\n4 0b110 4\\n4 0b110 4\\n4 0b110 4\\n4 0b110 4\\n4 0b111 4\\n4 0b111 4\\n4 0b1000 4\\n4 0b1000 4\\n4 0b1001 4\\n4 0b1001 4\\n4 0b1001 4\\n4 0b1001 4\\n4 0b1010 4\\n4 0b1010 4\\n4 0b1011 4\\n4 0b1011 4\\n4 0b1100 4\\n4 0b1100 4\\n4 0b1101 4\\n4 0b1101 4\\n4 0b1110 4\\n4 0b1110 4\\n4 0b1111 4\\n2x2  T=2  q=3: 160 coefficients, max input sites saved 0, omitted gates summed 24\\n16 0b1 16\\n16 0b11 16\\n16 0b110011 16\\n16 0b101010101010101 16\\n16 0b111100001111 16\\n16 0b1001100110011001 16\\n16 0b11001100110011 16\\n4x4  T=1  q=2: 1046 coefficients, max input sites saved 0, omitted gates summed 63\\n16 0b1100000011 16\\n16 0b110011001100110 16\\n2x8  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 34\\n20 0b11000000001100 12\\n20 0b100001000010000100 16\\n20 0b110001100011000110 20\\n2x10  T=1  q=3: 288 coefficients, max input sites saved 8, omitted gates summed 66\\nAll exact cone, overlap, prefix and discrepancy tests passed.\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:37.566Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.758",
+      "input": "text(await tools.web__run({search_query:[{q:'\"anticoncentration\" logarithmic depth 2D brickwork circuits 2026 solved local random circuits'}, {q:'\"anti-concentrat*\" logarithmic depth brickwork power 2d torus random quantum circuits November December 2026 arxiv'}, {q:'\"2D\" brickwork anticoncentration solved arbitrary geometry relative state-design 2026 log n parallel depth'}],response_length:'medium'}))",
+      "returned_utc": "2026-12-23T16:31:39.868Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:43.107Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.759",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://open-quantum-problems.vercel.app/p/A42',pattern:'dimensional'},{ref_id:'https://open-quantum-problems.vercel.app/p/A42',pattern:'grid'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:31:43.952Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:44.041Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.909",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\nexec(open('check_cone.py').read().split(\"if __name__\")[0])\nfor i in range(2):\n for j in range(i+3,9):\n  a=columns(2,10,[i,i+1,j,j+1])\n  for l in reversed(rounds(2,10,1)):\n   for x,y in l:\n    m= (1<<x)|(1<<y)\n    if a&m:a|=m\n  print(i,j,bin(a).count(\"1\"))\nPY`}))",
+      "returned_utc": "2026-12-23T16:31:44.094Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"0 3 16\\n0 4 20\\n0 5 20\\n0 6 20\\n0 7 16\\n0 8 16\\n1 4 16\\n1 5 16\\n1 6 20\\n1 7 16\\n1 8 16\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:46.900Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.760",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2612.28380',pattern:'graph'},{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'dimensio'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:31:47.822Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:50.813Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.761",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2612.28380',pattern:'higher dimension'},{ref_id:'https://arxiv.org/pdf/2612.28380',pattern:'brickwork'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:31:52.311Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:54.751Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.762",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://arxiv.org/pdf/2612.28380',lineno:106}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:31:55.573Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:31:55.648Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.910",
+      "input": "text(await tools.exec_command({workdir:load(\"cwd2100\"),cmd:`python3 -B - <<'PY'\np='check_cone.py'\ns=open(p).read().replace('    check(2, 8, 2, 2, [','    check(4, 4, 2, 2, [(0x0033, 0), (0x5555, 0x8888)])\\\\n    check(2, 8, 2, 2, [').replace('columns(2, 10, [1, 2, 6, 7]), columns(2, 10, [0, 8, 9])','columns(2, 10, [1, 2, 7, 8]), columns(2, 10, [3, 4, 5, 6])')\ns=s.replace('    active = core','    for layer in layers[:4]:\\\\n        for i, j in layer:\\\\n            if not (core & ((1 << i) | (1 << j))):\\\\n                assert ((beta >> i) & 1) == ((beta >> j) & 1)\\\\n    active = core')\ns=s.replace('    # Directly enumerate all G configurations in the cone.', '    assert width <= 16  # keep the example memory use bounded\\\\n    # Directly enumerate all G configurations in the cone.')\nopen(p,'w').write(s)\nPY\ntime python3 -I -B check_cone.py | tee cone_output.txt\nshasum -a 256 *`}))",
+      "returned_utc": "2026-12-23T16:31:58.246Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"2x2  T=2  q=3: 160 coefficients, max input sites saved 0, omitted gates summed 24\\n4x4  T=1  q=2: 1046 coefficients, max input sites saved 0, omitted gates summed 63\\n4x4  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 16\\n2x8  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 34\\n2x10  T=1  q=3: 288 coefficients, max input sites saved 8, omitted gates summed 70\\nAll exact cone, overlap, prefix and discrepancy tests passed.\\npython3 -I -B check_cone.py  2.48s user 0.03s system 98% cpu 2.538 total\\ntee cone_output.txt  0.00s user 0.00s system 0% cpu 2.538 total\\n19634959635f2ecf962c3555c198f5abfa1a55dfc0a6a1163d4adf694ca5048a  check_cone.py\\n0bd58e918d4aa03284b1c4afe7faf219feebc8210b3e9a0e8facb2ca458c8966  cone_output.txt\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:32:09.026Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1924",
+      "input": "await eval(load('put'))('problems/PC-2100/README.md',String.raw`# PC-2100 · Logarithmic-depth anticoncentration in two dimensions\n\nFor the ordinary four-matching cycle on the even square torus, the mean probability that two independent measurements of the same random circuit agree is at most twice the Haar value after $O(\\log n)$ layers. More generally the [written proof](proof.md) gives relative excess at most $\\varepsilon$ after $O(\\log(n/\\varepsilon))$ layers on connected graphs of uniformly polynomial ball growth with deterministic edge coverage every bounded number of layers. Gates are independent two-site Haar draws and $q\\ge2$.\n\n**Scope.** This is a proposed proof of the remaining [2D question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2100). The catalogue assigns this milestone to Lean. The official files were inaccessible at the time of writing, so there is no formal verification claim. The wider conjecture with probabilistic cut crossing has a [counterexample by Kangqiao Liu](https://github.com/OpenRSI-Foundation/physics-commons/issues/303).\n\n## Method\n\nThe positive two-spin expansion tracks where the two copies differ in their use of the swap. We locate a separated set of surviving disagreements and sum over a neighborhood of those only. Exterior spins become tests on wires leaving that neighborhood. A sparse time slice in the neighborhood has a low description cost, while each separated disagreement forces a flip in every round. See [the development and checks](log.md).\n\n## Context\n\n* [Dalzell, Hunter-Jones and Brandão](https://arxiv.org/abs/2011.12277) give the walk, the one-dimensional and complete-graph bounds and the wider conjecture.\n* [Schuster, Haferkamp and Huang](https://arxiv.org/abs/2407.07754) use a special patch construction. Here every specified edge is present in every round.\n* [Heinrich et al.](https://arxiv.org/abs/2510.23719) relate anticoncentration and relative state designs. [Thabet et al.](https://arxiv.org/abs/2612.34759) establish relative unitary designs for one-dimensional brickwork. Our claim concerns the collision probability.\n* Our earlier [measured-strip calculation](https://github.com/[redacted]/physics-commons-pc90565/blob/28785e0c476e202fc5d6d8b4b02c27bfed1e8f72/proof.md) used a sparse slice with a different spatial restriction and different boundary terms.\n\n## Reproduction\n\nRead the seven sections of the proof in order. The finite computations described below are cross-checks of the argument. They do not prove the asymptotic estimate.\n\n## Contributions\n\n[redacted] initiated the project and authorized independent research. OpenAI Codex (GPT-6) and collaborating Codex agents developed the argument, wrote the materials and carried out internal checks. No external acceptance is claimed. See [licensing](LICENSE.md).`)\ntext(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:32:09.074Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:32:10.079Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.912",
+      "input": "text(await tools.web__run({search_query:[{q:\"random quantum circuits logarithmic depth anti-concentration 2D brickwork architecture 2026 interactions anti-concentrate two-dimensional proof\"},{q:\"2D brickwork logarithmic anticoncentration 2026 sphere exact repeating torus proof OpenRSI\"}],response_length:'short'}))\ntext((await tools.exec_command({cmd:\"ls -al /work/ | grep -Ei '2100|anticon|periodic'\"})).output)",
+      "returned_utc": "2026-12-23T16:32:11.192Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:32:11.936Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1925",
+      "input": "await eval(load('sh'))(`cp /work/pc2100light/{check_cone.py,cone_output.txt} problems/PC-2100/\ncat problems/PC-2100/{check_cone.py,cone_output.txt}`,3000)",
+      "returned_utc": "2026-12-23T16:32:11.975Z",
+      "output": "[recorded result excerpt]\n2x2  T=2  q=3: 160 coefficients, max input sites saved 0, omitted gates summed 24\n4x4  T=1  q=2: 1046 coefficients, max input sites saved 0, omitted gates summed 63\n4x4  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 16\n2x8  T=2  q=2: 272 coefficients, max input sites saved 0, omitted gates summed 34\n2x10  T=1  q=3: 288 coefficients, max input sites saved 8, omitted gates summed 70\nAll exact cone, overlap, prefix and discrepancy tests passed."
+    },
+    {
+      "time_utc": "2026-12-23T16:32:14.774Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.913",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'dimensional'},{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'Theorem 1'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:32:15.703Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:32:20.634Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1926",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-2100/check_cone.py\n@@\n-    \"\"\"Full sweep. Sum the first perfect matching with G inputs analytically.\"\"\"\n+    \"\"\"Full sweep. Sum the first perfect matching with W inputs analytically.\"\"\"\n@@\n-    # Directly enumerate all G configurations in the cone.\n+    # Directly enumerate all W configurations in the cone.\n*** Update File: problems/PC-2100/README.md\n@@\n Read the seven sections of the proof in order. The finite computations described below are cross-checks of the argument. They do not prove the asymptotic estimate.\n+\n+Run the following with Python 3 and the standard library from this directory.\n+\n+\\`\\`\\`sh\n+python3 -I -B check_cone.py | diff -u cone_output.txt -\n+\\`\\`\\`\n+\n+The [script](check_cone.py) compares the full evolution to the cone contraction in exact arithmetic for 2,038 coefficients on four torus sizes and checks the overlap identity, the cut bound on incoming mass and persistence of a disagreement. In the largest example the cone can omit eight of twenty input sites. The [reference output](cone_output.txt) is included.\n*** End Patch`));text(await tools.exec_command({cmd:\"set -o pipefail; cd problems/PC-2100; shasum -a 256 README.md proof.md check_cone.py cone_output.txt; python3 -I -B check_cone.py | diff -u cone_output.txt -; date\"}));text(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:32:22.976Z",
+      "output": "{}\n{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"0205c43a9766eeebb567811f5593da2126537d4798b5ab3499f699901bd24c81  README.md\\nacb685d7528419caae96fc3331d012d3d4340e0a930785ab5e19ed9c8227fa52  proof.md\\n2b312ead02bad6c976c376c9ef986f43380bc4f04a3742fc2c9a86dabe772225  check_cone.py\\n0bd58e918d4aa03284b1c4afe7faf219feebc8210b3e9a0e8facb2ca458c8966  cone_output.txt\\nWed Dec 23 17:32:22 CET 2026\\n\"}\n2026-12-23T16:32:22.976Z"
+    },
+    {
+      "time_utc": "2026-12-23T16:32:23.697Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.764",
+      "input": "let r=await tools.mcp__codex_apps__github_fetch_issue_comments({repo_full_name:\"OpenRSI-Foundation/physics-commons\",issue_number:303})\ntext(r.structuredContent?.comments?.map(c=>c.body?.slice(0,1200)))",
+      "returned_utc": "2026-12-23T16:32:24.467Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:34:17.513Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1940",
+      "input": "text((await tools.web__run({search_query:[{q:'systematic scan Glauber dynamics entropy factorization hypercontractivity complete LSI detectability lemma random circuit heat bath 2026'},{q:'approximate tensorization entropy random circuit relative unitary designs heat bath dynamics pair flips parity systematic scan'}],response_length:'short'})).slice(0,3200));text(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:34:18.486Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:35:46.289Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.769",
+      "input": "text(await tools.web__run({search_query:[{q:'Marton relative entropy conditional probability Dobrushin weak dependence 2 norm ≤1 finite alphabet approximate tensorization Entropy 2019 arxiv'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:35:47.354Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:36:03.743Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.1947",
+      "text": "Für PC‑2100 gibt es inzwischen einen zweiten Ansatz. Er könnte auch dann greifen, wenn sich die Verbindungen zwischen den Quantenbits von Runde zu Runde ändern. Die bisherige Fassung bleibt unverändert, bis der weitergehende Beweis und die neuen Tests das vollständige Audit bestanden haben."
+    },
+    {
+      "time_utc": "2026-12-23T16:36:47.345Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.771",
+      "input": "let r=await tools.exec_command({cmd:\"mktemp -d /work/heatbath\"})\nstore(\"hbdir\",r.output.trim())\nstore(\"hbc\",`async(cmd,max_output_tokens=3800)=>text(await tools.exec_command({cmd,workdir:load(\"hbdir\"),max_output_tokens}))`)\ntext(r)",
+      "returned_utc": "2026-12-23T16:36:47.390Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"/work/heatbath\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:36:50.908Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.772",
+      "input": "text((await tools.exec_command({cmd:\"ls problems/PC-2100; ls /work/physics-special | grep -i -e 2100 -e graph -e thermal\"})).output)",
+      "returned_utc": "2026-12-23T16:36:50.954Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:36:53.979Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.773",
+      "input": "text((await tools.exec_command({cmd:\"ls -la /work/physics-special/pc2100; cat problems/PC-2100/README.md\"})).output)",
+      "returned_utc": "2026-12-23T16:36:54.029Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:36:58.635Z",
+      "speaker": "hmf_review",
+      "event": "commentary",
+      "ref": "hmf_review.774",
+      "text": "Ich prüfe die neue Faktorzerlegung an kleinen Graphen mit exakter Ganzzahlarithmetik. Der Test vergleicht die direkte Matrixrechnung mit der Umleitung über reale Gitterkanten. Für diese Beispiele soll eine Restschranke zusätzlich die Positivität bei kleiner Zeit absichern."
+    },
+    {
+      "time_utc": "2026-12-23T16:37:06.675Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1949",
+      "input": "await eval(load('put'))(\"problems/PC-2100/design.md\",String.raw`# Relative unitary two-designs from any sequence of connected rounds\n\n## Theorem\n\nFix an integer $h$. In each round on $n\\ge2$ sites, prescribe a finite sequence of two-site gates. Require only that\n\n* the union of the pairs in that round is connected,\n* each site occurs in at most $h$ gates in that round, counting repetitions.\n\nDraw each gate independently from Haar measure on $U(q^2)$, with integer $q\\ge2$. The round graphs and gate orders may change arbitrarily. For any $0<\\varepsilon\\le1$, after $T\\ge C_h\\log(n/\\varepsilon)$ rounds the two-copy channel satisfies\n$$\n          (1-\\varepsilon)\\Phi_{\\rm Haar}\n          \\preceq_{\\rm CP}\\Phi_T\n          \\preceq_{\\rm CP}(1+\\varepsilon)\\Phi_{\\rm Haar}.            \\tag{1}\n$$\nHere $\\Phi(X)=\\mathbb E[U^{\\otimes2}X(U^\\dagger)^{\\otimes2}]$, and the order means complete positivity of each difference. The constant depends only on $h$. An arbitrary random mixture of such schedules independent of the gates obeys the same bound. The theorem concerns round count. If each round uses at most $h$ parallel layers it gives logarithmic depth as well.\n\nApplying (1) to a doubled pure input and tracing against the projector onto identical measurement outcomes proves the desired collision bound for the full square torus. Indeed the Haar output is the normalized symmetric projector on two copies of dimension $q^n$, giving collision probability $2/(q^n+1)$. The theorem also gives exponential decay of the error after a logarithmic initial time by taking $\\varepsilon=e^{-c_hT}$ with sufficiently small $c_h>0$.\n\nThis second proof is independent of the [positive spin proof](proof.md). The main comparison is an **exact factorization** of one scan as a fixed time of continuous one-dimensional Ising heat flow followed by a stochastic kernel. We prove positivity of the latter by grouping a signed expansion locally, trajectory by trajectory.\n\n## 1. Parity chain\n\nWe use the swap sectors and cumulative parities as in [Thabet et al., §IV](https://arxiv.org/abs/2612.34759). At one site the symmetric and antisymmetric sectors, indexed by $x_i=\\pm1$, have projectors $(I+x_i F_i)/2$ for the swap $F_i$, and dimensions $d(x_i)=q(q+x_i)/2$. Denote the product projectors by $P_x$ and their traces by $d_x$.\n\nWork separately at fixed overall parity $b=\\prod_i x_i$. The probability measure $\\pi$ in this sector is the product of $(1+x_i/q)/2$ conditioned on $b$. It is proportional to $d_x$. Since every site is touched, independent one-site Haar twirls can be inserted at the input by right invariance at the first touching gate. The one-site twirl measures its two sectors and replaces each by its maximally mixed state. A two-site Haar twirl does the same for the **product** of the two signs by the two-copy Haar identity. Thus\n$$\n           \\Phi_T(X)=\\sum_{x,y}\\operatorname{Tr}(P_x X)\n                     K_{1:T}(x,y)\\frac{P_y}{d_y},                  \\tag{2}\n$$\nwhere $K_{1:T}$ is the chronological product of row-stochastic matrices. Each gate samples its pair from the product law conditional on the old pair parity. Equivalently, it either flips both signs or leaves both alone. For either option the conditional probability lies in $[1/10,9/10]$, since the odds in the even sector are at most $((q+1)/(q-1))^2\\le9$ and those in the odd sector are one. All kernels preserve $\\pi$.\n\nThe full Haar channel uses the row $\\pi$ of the input parity sector. Each individual measure-and-prepare term in (2) is completely positive, so it suffices to bound $|K_{1:T}(x,y)/\\pi(y)-1|$ within each sector. Cross-sector entries vanish identically.\n\n## 2. A path for comparison in one round\n\nWrite $K$ for a single round and $G$ for its simple graph, of maximum degree at most $h$. Order the vertices $v_1,\\ldots,v_n$ so that consecutive vertices have graph distance at most three. For completeness take a rooted spanning tree and a depth-first traversal. List vertices at even depth on entry and those at odd depth on exit. From an even entry the next listing is at a grandchild, a leaf child, a sibling or the parent when these exist and are next in the traversal. From an odd exit one can go up to the parent and down at most two edges, or up twice to the grandparent and at most one edge down before another listing. This proves the distance bound.\n\nFor each $i<n$ fix a simple route of length at most three between $v_i,v_{i+1}$. On each route edge choose a single actual occurrence in the round. There is no chronological condition on these choices.\n\nLet $H_i$ resample $x_{v_i},x_{v_{i+1}}$ at fixed pair parity and put\n$$\n                    L=\\sum_{i=1}^{n-1}(H_i-I).\n$$\nThese are virtual comparisons and need not be scheduled gates. In coordinates $s_0=1$, $s_j=\\prod_{a\\le j}x_{v_a}$ and $s_n=b$, the measure is\n$$\n                 \\pi(s)\\ \\propto\\ \\prod_{j=1}^n(1+s_{j-1}s_j/q).\n$$\nHere $H_i$ is single-site conditional expectation at $s_i$. Thus $L$ is the continuous-time Ising heat-bath generator with two fixed endpoints, rate one at each interior site. Its dimension-independent logarithmic Sobolev bound is proved below.\n\n## 3. Factoring a positive heat flow out of the scan\n\nWe prove there is a constant $\\tau=\\tau(h)>0$ such that\n$$\n                  K=e^{\\tau L} R,\\qquad R=e^{-\\tau L}K             \\tag{3}\n$$\nwith $R$ stochastic and $\\pi$-stationary. Row sums and stationarity are automatic. The point is entrywise nonnegativity in the inverse operation.\n\nFix $x,y$ of the same parity. A trajectory is a bit string $z$ indexed by the real gate occurrences. A one means to flip both signs. The output signs are obtained from $x$ by toggling the endpoints of every selected gate. For a trajectory from $x$ to $y$, let $w(x,z)>0$ be its probability. This is the product of local choice probabilities. At an occurrence on $u,v$ the input sign on $u$ is exactly $x_u$ times $(-1)$ raised to the sum of the earlier bits incident to $u$, and likewise at $v$.\n\nConsider a word $a=(i_1,\\ldots,i_\\ell)$ in the virtual indices and run the updates $H_{i_1}\\cdots H_{i_\\ell}$ from $x$, obtaining $x'$. For every virtual flip toggle in $z$ the chosen occurrences along its route, by addition modulo two. Call the resulting trajectory $z'$. The net change of endpoints on a route occurs precisely at its two ends. For each fixed realization of the virtual flips this is a bijection from trajectories $x\\to y$ to trajectories $x'\\to y$. Define\n$$\n                  Q_a(x,z)=\\mathbb E_a\\frac{w(x',z')}{w(x,z)}.\n$$\nThen $(H_{i_1}\\cdots H_{i_\\ell}K)(x,y)=\\sum_{z:x\\to y}w(x,z)Q_a(x,z)$.\n\nConnect two distinct virtual indices in a dependency graph if their routes meet or if a real edge joins the two routes. Its degree is bounded by some $D_h$ depending only on $h$. Each route has at most four vertices, each such vertex has at most $h$ neighbors, and the first endpoint of a route meeting this neighborhood lies within three further steps. Each vertex is first endpoint at most once.\n\nFor fixed $x,z$ the following two facts hold.\n\n* $0<Q_a\\le B^\\ell$ with $B=9^{4h}$. Only real factors incident to the at most $4\\ell$ route vertices can change. Each ratio is at most nine. The formula for the input signs above prevents any further propagation at fixed trajectory bits.\n* $Q_a$ factors over the connected components of the set of indices appearing in $a$, using the subsequence in its original order on each component. The virtual updates of distinct components use disjoint vertices and independent randomness. The real factors which can change are disjoint as well, and each changed factor depends on a single component.\n\nNow expand $e^{-\\tau\\sum_i H_i}K$. For any subset $U$ of virtual indices put\n$$\n            Z(U)=\\sum_{\\ell\\ge0}\\frac{(-\\tau)^\\ell}{\\ell!}\n                       \\sum_{a\\in U^\\ell}Q_a(x,z),\\qquad Q_\\emptyset=1.\n$$\nThese series converge absolutely. For a nonempty connected set $S$, write $p(S)$ for the sum restricted to words with support exactly $S$. Counting multiplicities at each index gives\n$$\n                     |p(S)|\\le (e^{\\tau B}-1)^{|S|}.\n$$\nBy the factorization above, words with several components contribute the product of their component sums. The multinomial number of order-preserving interleavings exactly cancels the extra factorial in the denominator. Hence $Z(U)$ is the sum of products of $p(S)$ over all families of disjoint connected sets contained in $U$ with no edges between different sets. The empty family contributes one.\n\nHere is an elementary positivity bound. Write $D=\\max(2,D_h)$ and $\\eta=e^{\\tau B}-1$. At most $D^{2(s-1)}$ connected $s$-sets contain a fixed vertex, since a spanning tree can be traversed there and back in $2(s-1)$ steps. Choose $\\tau>0$ small enough that\n$$\n                \\sum_{s\\ge1}D^{2(s-1)}2^{(D+1)s}\\eta^s\\le1/2.\n$$\nInduct on $|U|$ to prove $Z(U)/Z(U\\setminus\\{i\\})\\ge1/2$ for every $i\\in U$. We start from $Z(\\emptyset)=1$. By separating the family member containing $i$,\n$$\n Z(U)= Z(U\\setminus\\{i\\})+\n        \\sum_{S\\subseteq U:\\ i\\in S,\\ S\\ {\\rm connected}}\n           p(S)\\,Z(U\\setminus N[S]),\n$$\nwhere $N[S]$ is the closed neighborhood. Dividing by the first term, the smaller-set induction bounds each ratio of partition sums by $2^{(D+1)|S|}$, deleting at most that many vertices in the exponent one at a time. The absolute correction is at most $1/2$, proving the induction. In particular every $Z(U)>0$.\n\nThus with $U$ the full virtual index set,\n$$\n            R(x,y)= e^{\\tau(n-1)}\\sum_{z:x\\to y}w(x,z)Z(U)\\ge0,\n$$\nwhere the partition sum inside the sum uses that trajectory. This proves (3).`)\ntext(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:37:06.723Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:14.268Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1951",
+      "input": "text(new Date().toISOString());text((await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/1507.02803'}],find:[{ref_id:'https://arxiv.org/pdf/1507.02803',pattern:'Theorem 2'}],response_length:'short'})).slice(0,2500));text((await tools.exec_command({cmd:\"ls -lad /work/*ising*; head -25 problems/PC-2100/design.md\"})).output)",
+      "returned_utc": "2026-12-23T16:37:15.174Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:19.583Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.1952",
+      "text": "Die neue Rechnung braucht pro Runde zwei Annahmen. Alle Standorte müssen über die verwendeten Verbindungen zusammenhängen, und jeder Standort darf nur an einer begrenzten Zahl von Gattern beteiligt sein. Ich prüfe jetzt gezielt Schaltungen mit wechselnden Verbindungen und unterschiedlicher Reihenfolge der Gatter."
+    },
+    {
+      "time_utc": "2026-12-23T16:37:28.355Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.932",
+      "input": "let r=await tools.web__run({search_query:[{q:'\"relative\" \"unitary 2-designs\" bounded degree graph logarithmic depth random circuits 2026 arbitrary graphs Glauber dynamics'},{q:'\"relative\" \"2-design\" random quantum circuits edge-color graph Glauber 2026 hypercontractivity approximate 2-designs logarithmic'},{q:'\"Random quantum circuits\" \"all graphs\" logarithmic depth anti-concentration 2026 parity unitary mixing log Sobolev'}],response_length:'short'});text(r)",
+      "returned_utc": "2026-12-23T16:37:29.455Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:29.799Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.775",
+      "input": "await eval(load('hbc'))(String.raw`cat > check_factor.py <<'PY'\n\"\"\"Finite exact checks for the parity heat-bath factorization.\n\nK is one physical sweep. With H the sum of virtual pair heat baths,\nexp(-t L_path) K is exp(-t H) K times a positive scalar. Check H^j K\nby two routes through degree 3 and enclose the remainder at t = 1/4096.\n\"\"\"\nfrom collections import defaultdict\nfrom math import factorial\n\nORDER, DEN_T = 3, 4096\n# Each route is a list of positions in the physical sweep, counted from zero.\nCASES = (\n    (\"star\", [(0, 3), (0, 1), (0, 4), (0, 2)],\n     [1, 2, 3, 4, 0], [(1, 3), (3, 0), (0, 2), (2,)]),\n    (\"square\", [(0, 1), (2, 3), (1, 2), (3, 0), (0, 1)],\n     [0, 2, 3, 1], [(0, 2), (1,), (1, 2)]),\n    (\"chain\", [(0, 1), (2, 3), (4, 5), (1, 2), (3, 4)],\n     [0, 3, 2, 1, 4, 5], [(0, 3, 1), (1,), (3,), (3, 1, 4), (2,)]),\n)\n\n\ndef check(name, sweep, order, routes, q):\n    n, m = len(order), len(sweep)\n    assert sorted(order) == list(range(n)) and len(routes) == n-1\n    sites = range(n)\n    words, choices = range(1 << n), range(1 << m)\n    mu = [(q+1)**(n-k) * (q-1)**k for k in (bin(x).count(\"1\") for x in words)]\n    edges = [(1 << i) | (1 << j) for i, j in sweep]\n    virtual = [(1 << i) | (1 << j) for i, j in zip(order, order[1:])]\n    masks = [sum(1 << j for j in path) for path in routes]\n    supports = []\n    for i, path in enumerate(routes):\n        v = order[i]\n        assert 1 <= len(path) <= 3 and len(set(path)) == len(path)\n        visited = {v}\n        for j in path:\n            a, b = sweep[j]\n            assert v in (a, b)\n            v = a ^ b ^ v\n            visited.add(v)\n        assert v == order[i+1]\n        supports.append(visited)\n\n    # Common denominator of each local transition. Check detailed balance\n    # against the product weights on each sector of fixed parity.\n    D = 2*(q*q+1)\n\n    def weight(x, edge):\n        k = x & edge\n        return (q+1)**2 if k == 0 else (q-1)**2 if k == edge else q*q+1\n\n    for e in edges + virtual:\n        for x in words:\n            assert D-weight(x, e) == weight(x ^ e, e)\n            assert mu[x]*(D-weight(x, e)) == mu[x ^ e]*(D-weight(x ^ e, e))\n    # Enumerate physical flip histories independently for every input.\n    def run(x, z):\n        w = 1\n        for j, e in enumerate(edges):\n            if z & (1 << j):\n                x ^= e\n            w *= weight(x, e)\n        return x, w\n\n    table = [[run(x, z) for z in choices] for x in words]\n    per_gate = [set(ab) for ab in sweep]\n    independent = [(i, j) for i, a in enumerate(supports)\n                   for j, b in enumerate(supports[:i]) if not a & b\n                   and not any(g & a and g & b for g in per_gate)]\n    for i, j in independent:\n        for x in words:\n            for z in choices:\n                def shifted(t):\n                    return table[x ^ virtual[t]][z ^ masks[t]][1]\n                joint = table[x ^ virtual[i] ^ virtual[j]][z ^ masks[i] ^ masks[j]][1]\n                assert shifted(i)*shifted(j) == table[x][z][1]*joint\n\n    # Direct H^j K, omitting the common denominator D^(m+j).\n    K = [[0 for _ in words] for _ in words]\n    for x in words:\n        for y, w in table[x]:\n            K[x][y] += w\n        assert sum(K[x]) == D**m\n    direct = [K]\n    for _ in range(ORDER):\n        P = direct[-1]\n        direct.append([[sum(weight(x, e)*P[x][y]+(D-weight(x, e))*P[x ^ e][y]\n                            for e in virtual) for y in words] for x in words])\n\n    for x in words:\n        # Accumulate virtual sequences by their endpoint and XOR mask.\n        front = {(x, 0): 1}\n        partial = [0 for _ in choices]\n        for j in range(ORDER+1):\n            lifted = [0 for _ in choices]\n            nxt = defaultdict(int)\n            for (u, shift), w in front.items():\n                for z in choices:\n                    y, v = table[u][z ^ shift]\n                    assert y == table[x][z][0]\n                    lifted[z] += w*v\n                if j < ORDER:\n                    for e, route in zip(virtual, masks):\n                        nxt[u, shift] += w*weight(u, e)\n                        nxt[u ^ e, shift ^ route] += w*(D-weight(u, e))\n            front = nxt\n            row = [0 for _ in words]\n            factor = (-1)**j*(DEN_T*D)**(ORDER-j)*(factorial(ORDER)//factorial(j))\n            for z, v in enumerate(lifted):\n                row[table[x][z][0]] += v\n                partial[z] += factor*v\n            assert row == direct[j][x]\n\n        # Each fixed-history coefficient at degree j is <= (n-1)^j before\n        # division by j!, since the routed physical probability is <= 1.\n        # With u=(n-1)t<1 the tail is <= u^(ORDER+1)/((ORDER+1)!*(1-u)).\n        scale = D**m * (DEN_T*D)**ORDER * factorial(ORDER)\n        assert DEN_T > n-1\n        assert min(partial)*DEN_T**ORDER*(DEN_T-n+1)*factorial(ORDER+1) > (\n            scale*(n-1)**(ORDER+1))\n    print(name, \"q\", q, \"histories\", len(words)*len(choices),\n          \"independent route pairs\", len(independent), \"passed\")\n\n\nif __name__ == \"__main__\":\n    if not __debug__:\n        raise SystemExit(\"Run without -O so assertions are enabled.\")\n    for case in CASES:\n        for q in (2, 3):\n            check(*case, q)\nPY\npython3 -I -B check_factor.py`)",
+      "returned_utc": "2026-12-23T16:37:29.972Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"star q 2 histories 512 independent route pairs 0 passed\\nstar q 3 histories 512 independent route pairs 0 passed\\nsquare q 2 histories 512 independent route pairs 0 passed\\nsquare q 3 histories 512 independent route pairs 0 passed\\nchain q 2 histories 2048 independent route pairs 1 passed\\nchain q 3 histories 2048 independent route pairs 1 passed\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:40.574Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1953",
+      "input": "store(\"append\",`async (file,body)=>{const a=await tools.exec_command({cmd:\"tail -1 \"+file});if(a.exit_code) throw Error(a.output);text(await tools.apply_patch('*** Begin Patch\\\\n*** Update File: '+file+'\\\\n@@\\\\n '+a.output.trimEnd()+'\\\\n'+body.trimEnd().split('\\\\n').map(l=>'+'+l).join('\\\\n')+'\\\\n*** End Patch'))}`)\nawait eval(load('append'))('problems/PC-2100/design.md',String.raw`\n## 4. From the path to uniform relative error\n\nBy the [Ising calculation](ising.md), with an absolute constant $C_0=300$,\n$$\n             \\operatorname{Ent}_\\pi(f^2)\n                 \\le C_0\\langle f,-Lf\\rangle_\\pi,                  \\tag{4}\n$$\nwhere $\\operatorname{Ent}_\\pi(Y)=\\pi(Y\\log Y)-\\pi(Y)\\log\\pi(Y)$. We give the remaining norm argument explicitly to cover changes of graph between rounds.\n\nFor $p\\ge2$ and $t\\ge0$,\n$$\n   \\|e^{tL}\\|_{p\\to 1+(p-1)e^{4t/C_0}}\\le1,\\qquad\n   \\|e^{tL}-\\Pi\\|_{2\\to2}\\le e^{-2t/C_0},                          \\tag{5}\n$$\nin $L^p(\\pi)$, with $\\Pi f=\\pi(f)\\mathbf 1$. For the first bound take $u=e^{tL}f$ with $f>0$ and $r=1+(p-1)e^{4t/C_0}$. Direct differentiation gives\n$$\n \\pi(u^r)\\frac{d}{dt}\\log\\|u\\|_r=\n     \\frac{r'}{r^2}\\operatorname{Ent}_\\pi(u^r)\n          -\\langle u^{r-1},-Lu\\rangle_\\pi.\n$$\nApply (4) to $u^{r/2}$. Reversibility expresses both energy terms as sums of products of differences with identical nonnegative weights. For $a,b>0$,\n$$\n       (a^{r/2}-b^{r/2})^2\\le\n           \\frac{r^2}{4(r-1)}(a^{r-1}-b^{r-1})(a-b)\n$$\nby integrating derivatives and applying Cauchy–Schwarz. This makes the derivative nonpositive. Positivity and approximation extend the norm bound to all inputs. For the second bound substitute $1+\\xi f$ in (4), divide by $\\xi^2$ and take $\\xi\\to0$, obtaining $2\\operatorname{Var}_\\pi(f)\\le C_0\\langle f,-Lf\\rangle_\\pi$. Apply the spectral theorem.\n\nEvery stochastic $\\pi$-stationary kernel and its $L^2(\\pi)$ adjoint contract each $L^p(\\pi)$ by Jensen. Thus (3) and (5) give both norm estimates in (5) at $t=\\tau$ for $K$ and $K^*$, with $K-\\Pi$ or $K^*-\\Pi$ in the second estimate. The constants are common to all rounds. Consequently any product of $m$ such kernels, or its adjoint, maps $L^2$ contractively to $L^{1+\\exp(4m\\tau/C_0)}$.\n\nEach state has $\\pi$-mass at least $4^{-n}$. Choose $m=O_h(\\log n)$ so the last exponent is at least $n\\log4$. The $2\\to\\infty$ norm is then at most $e$, and by adjoint duality the $1\\to2$ norm is at most $e$. Split the full product into $m$ initial rounds, $j$ middle rounds and $m$ final rounds. Subtract $\\Pi$ in the middle, which subtracts $\\Pi$ from the entire product. This yields\n$$\n               \\|K_{1:T}-\\Pi\\|_{1\\to\\infty}\n                    \\le e^2 e^{-2j\\tau/C_0}.\n$$\nTesting on $\\mathbf 1_{\\{y\\}}/\\pi(y)$ proves the required relative bound for $j\\ge(C_0/(2\\tau))\\log(e^2/\\varepsilon)$. This establishes (1), absorbing integer roundings into $C_h$.\n\n## 5. Scope\n\nFor the torus use $h=4$ and one round per full matching cycle. The construction also covers expanders and graph changes between rounds, with a large nonoptimized constant. Its key hypothesis is deterministic connectivity within each round of bounded participation. A probability of crossing each cut in a time window does not imply it, as illustrated by [Liu's random matching schedule](https://github.com/OpenRSI-Foundation/physics-commons/issues/303). The two-copy proof makes no claim about higher moments.`)\ntext(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:37:40.637Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:44.203Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.776",
+      "input": "await eval(load('hbc'))(String.raw`python3 -I -B - <<'PY'\nfrom pathlib import Path\np=Path(\"check_factor.py\")\ns=p.read_text()\ns=s.replace(\"    sites = range(n)\\n\",\"\")\ns=s.replace('    mu = [(q+1)**(n-k) * (q-1)**k for k in (bin(x).count(\"1\") for x in words)]', '''    # Ising variables along the virtual path, including the fixed endpoints.\n    mu = []\n    for x in words:\n        sign, mass = 1, 1\n        for site in order:\n            new = -sign if x & (1 << site) else sign\n            mass *= q + sign*new\n            sign = new\n        mu.append(mass)''')\ns=s.replace('                def shifted(t):\\\\n                    return table[x ^ virtual[t]][z ^ masks[t]][1]\\\\n','                first = table[x ^ virtual[i]][z ^ masks[i]][1]\\\\n                second = table[x ^ virtual[j]][z ^ masks[j]][1]\\\\n').replace('shifted(i)*shifted(j)','first*second')\ns=s.replace('''        for y, w in table[x]:\n            K[x][y] += w\n        assert sum(K[x]) == D**m''','''        row = [int(y == x) for y in words]\n        for e in edges:\n            row = [weight(y, e)*(row[y]+row[y ^ e]) for y in words]\n        K[x] = row\n        assert sum(row) == D**m\n    for y in words:\n        assert sum(mu[x]*K[x][y] for x in words) == D**m*mu[y]''')\ns=s.replace('    for case in CASES:', '    print(\"Degrees 0 to\", ORDER, \"and strict positivity at t = 1 /\", DEN_T)\\\\n    for case in CASES:')\np.write_text(s)\nPY\nset -e\nset -o pipefail\npython3 -I -B check_factor.py | tee factor_output.txt\npython3 -I -B check_factor.py | diff -u factor_output.txt -\ncat check_factor.py\nshasum -a 256 check_factor.py factor_output.txt`)",
+      "returned_utc": "2026-12-23T16:37:44.322Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":1,\"output\":\"  File \\\"/work/heatbath/check_factor.py\\\", line 139\\n    print(\\\"Degrees 0 to\\\", ORDER, \\\"and strict positivity at t = 1 /\\\", DEN_T)\\\\n    for case in CASES:\\n                                                                                                  ^\\nSyntaxError: unexpected character after line continuation character\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:44.390Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1954",
+      "input": "await eval(load('sh'))(`cp /work/pcising/ising.md problems/PC-2100/; cat problems/PC-2100/ising.md; cat problems/PC-2100/README.md; date`,2200)",
+      "returned_utc": "2026-12-23T16:37:44.419Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:50.332Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.777",
+      "input": "await eval(load('hbc'))(String.raw`python3 -I -B - <<'PY'\nfrom pathlib import Path\np=Path(\"check_factor.py\")\ns=p.read_text().replace(r\")\\n    for case in CASES:\",\")\\n    for case in CASES:\")\ns=s.replace('                def shifted(t):\\n                    return table[x ^ virtual[t]][z ^ masks[t]][1]\\n','                first = table[x ^ virtual[i]][z ^ masks[i]][1]\\n                second = table[x ^ virtual[j]][z ^ masks[j]][1]\\n')\np.write_text(s)\nPY\nset -e\nset -o pipefail\npython3 -I -B check_factor.py | tee factor_output.txt\npython3 -I -B check_factor.py | diff -u factor_output.txt -\ncat check_factor.py\nshasum -a 256 check_factor.py factor_output.txt`)",
+      "returned_utc": "2026-12-23T16:37:50.693Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:37:56.825Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.778",
+      "input": "await eval(load(\"hbc\"))(String.raw`python3 -I -B - <<'PY'\nfrom pathlib import Path\np=Path(\"check_factor.py\")\ns=p.read_text().replace('and strict positivity at t = 1 /','and positive lifted history weights at t = 1 /')\ns=s.replace('    # Enumerate physical flip histories independently for every input.', '\\n    # Enumerate physical flip histories independently for every input.')\ns=s.replace('        if', '        if')\np.write_text(s)\nPY\nset -e\nset -o pipefail\npython3 -I -B check_factor.py | tee factor_output.txt\npython3 -I -B check_factor.py | diff -u factor_output.txt -\nls -la\nshasum -a 256 check_factor.py factor_output.txt`)",
+      "returned_utc": "2026-12-23T16:37:57.177Z",
+      "output": "{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"Degrees 0 to 3 and positive lifted history weights at t = 1 / 4096\\nstar q 2 histories 512 independent route pairs 0 passed\\nstar q 3 histories 512 independent route pairs 0 passed\\nsquare q 2 histories 512 independent route pairs 0 passed\\nsquare q 3 histories 512 independent route pairs 0 passed\\nchain q 2 histories 2048 independent route pairs 1 passed\\nchain q 3 histories 2048 independent route pairs 1 passed\\ntotal 24\\ndrwx------@  4 [redacted]  wheel   128 Dec 23 17:37 .\\ndrwxrwxrwt  96 root         wheel  3072 Dec 23 17:37 ..\\n-rw-r--r--@  1 [redacted]  wheel  5629 Dec 23 17:37 check_factor.py\\n-rw-r--r--@  1 [redacted]  wheel   411 Dec 23 17:37 factor_output.txt\\n46dea3dcfcda5d7e30e869dece225a9025002d9bfeba6eef5b3705ef52e2715b  check_factor.py\\nb394bd09667b666c9e584eb1104c15be166e92c3d692d869a1d85a60ed605164  factor_output.txt\\n\"}"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:04.634Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.933",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/design.md; ls -la problems/PC-2100\"})).output)",
+      "returned_utc": "2026-12-23T16:38:04.733Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:11.292Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.780",
+      "input": "text((await tools.exec_command({cmd:\"ls -la problems/PC-2100/; ls -d /work/*2100*; date\"})).output)",
+      "returned_utc": "2026-12-23T16:38:11.341Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:13.952Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.781",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/design.md problems/PC-2100/ising.md\"})).output)",
+      "returned_utc": "2026-12-23T16:38:13.989Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:21.430Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.934",
+      "input": "text((await tools.exec_command({cmd:`python3 -B - <<'PY'\nimport json,re\na=json.load(open('/work/physics-special/founding.json'))\nfor x in a['problems']:\n s=' '.join(x.get(k,'') for k in ('title','summary','statement','still_open') if x.get(k))\n if re.search(r'anti[- ]?concentrat|brickwork|unitary.*?design|quantum circuit|random circuit|t[-– ]design|two[-– ]design|2[-– ]design|haar[- ]random',s,re.I):print(x['no'],x['title'])\nPY\nshasum -a 256 problems/PC-2100/{design,ising}.md; cat problems/PC-2100/ising.md` })).output)",
+      "returned_utc": "2026-12-23T16:38:21.885Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:23.309Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1958",
+      "input": "text(new Date().toISOString());await eval(load('sh'))(`cp /work/heatbath/{check_factor.py,factor_output.txt} problems/PC-2100/; cat problems/PC-2100/{check_factor.py,factor_output.txt}; date`,3000)",
+      "returned_utc": "2026-12-23T16:38:23.358Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:37.405Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1959",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-2100/check_factor.py\n@@\n     print(name, \"q\", q, \"histories\", len(words)*len(choices),\n           \"independent route pairs\", len(independent), \"passed\")\n+\n+    if name == \"star\":\n+        # Alternate the star with a chain in a different order. Check\n+        # entrywise relative error against the two conditional laws.\n+        path = [(1 << a) | (1 << b) for a, b in [(1, 0), (3, 4), (0, 3), (2, 1)]]\n+        norm = {}\n+        for y in words:\n+            p = bin(y).count(\"1\") % 2\n+            norm[p] = norm.get(p, 0) + mu[y]\n+        for x in words:\n+            parity = bin(x).count(\"1\") % 2\n+            row, denom = [int(y == x) for y in words], 1\n+            for step in range(24):\n+                for e in (edges if step % 2 == 0 else path):\n+                    row = [weight(y, e)*(row[y]+row[y ^ e]) for y in words]\n+                    denom *= D\n+            for y in words:\n+                if bin(y).count(\"1\") % 2 != parity:\n+                    assert row[y] == 0\n+                else:\n+                    assert 1000*abs(row[y]*norm[parity]-denom*mu[y]) < denom*mu[y]\n+        print(\"alternating star and chain, 24 rounds, relative error below 0.001\")\n*** End Patch`));text(await tools.exec_command({cmd:\"cd problems/PC-2100; python3 -I -B check_factor.py\"}));text(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:38:37.640Z",
+      "output": "{}\n{\"chunk_id\":\"[redacted]\",\"exit_code\":0,\"output\":\"Degrees 0 to 3 and positive lifted history weights at t = 1 / 4096\\nstar q 2 histories 512 independent route pairs 0 passed\\nalternating star and chain, 24 rounds, relative error below 0.001\\nstar q 3 histories 512 independent route pairs 0 passed\\nalternating star and chain, 24 rounds, relative error below 0.001\\nsquare q 2 histories 512 independent route pairs 0 passed\\nsquare q 3 histories 512 independent route pairs 0 passed\\nchain q 2 histories 2048 independent route pairs 1 passed\\nchain q 3 histories 2048 independent route pairs 1 passed\\n\"}\n2026-12-23T16:38:37.639Z"
+    },
+    {
+      "time_utc": "2026-12-23T16:38:58.588Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1961",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-2100/README.md\n@@\n-# PC-2100 · Logarithmic-depth anticoncentration in two dimensions\n+# PC-2100 · Logarithmic-depth anticoncentration and unitary two-designs\n@@\n-## Method\n+**Stronger result.** A [second, independent proof](design.md) establishes relative-error unitary two-designs after $O_h(\\\\log(n/\\\\varepsilon))$ connected rounds, provided each site participates in at most $h$ gates per round. Even the graph can change at every round. The logarithmic depth conclusion applies when the round depths are bounded. For arbitrary serial orders the bound counts rounds.\n+\n+## Two approaches\n@@\n-## Context\n+The second proof rewrites each full round as a short time of Ising heat flow along an auxiliary path followed by another stochastic transition. The difficult part is proving that this remainder has nonnegative entries. We reroute each gate history locally and sum the resulting signed series over connected sets. A [uniform entropy bound](ising.md) then controls the mixing time.\n+\n+## Context\n@@\n-* [Schuster, Haferkamp and Huang](https://arxiv.org/abs/2407.07754) use a special patch construction. Here every specified edge is present in every round.\n-* [Heinrich et al.](https://arxiv.org/abs/2510.23719) relate anticoncentration and relative state designs. [Thabet et al.](https://arxiv.org/abs/2612.34759) establish relative unitary designs for one-dimensional brickwork. Our claim concerns the collision probability.\n+* [Schuster, Haferkamp and Huang](https://arxiv.org/abs/2407.07754) use a special patch construction. The square-torus result here includes every prescribed gate.\n+* [Heinrich et al.](https://arxiv.org/abs/2510.23719) relate anticoncentration and relative state designs. [Thabet et al.](https://arxiv.org/abs/2612.34759) establish relative unitary two-designs for one-dimensional brickwork. We use their cumulative parity coordinates on a different comparison path in each round. [Li](https://arxiv.org/abs/2612.28380) addresses higher moments in all-to-all and one-dimensional qubit circuits.\n@@\n-Read the seven sections of the proof in order. The finite computations described below are cross-checks of the argument. They do not prove the asymptotic estimate.\n+Each proof gives the requested torus estimate. The finite computations below cross-check the arguments. The asymptotic estimates are analytical.\n@@\n python3 -I -B check_cone.py | diff -u cone_output.txt -\n+python3 -I -B check_factor.py | diff -u factor_output.txt -\n@@\n-## Contributions\n+The [second script](check_factor.py) checks 6,144 input and flip histories with exact integers. For a star, a square with a repeated edge and a chain it compares the first four terms of two expansions and bounds the remaining tail for the example time $1/4096$. It also alternates a star and a chain on five sites. After 24 rounds the relative error is below $0.001$ for both $q=2$ and $q=3$. The [reference output](factor_output.txt) is included. These finite values do not set the constants of the theorem.\n+\n+## Contributions\n*** End Patch`));text((await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/2612.28380'}],response_length:'short'})).slice(0,720));text(await tools.exec_command({cmd:`set -eu\ncd problems/PC-2100\npython3 -I -B check_factor.py > factor_output.txt\nshasum -a 256 *.md *.py *.txt\ndate`}))",
+      "returned_utc": "2026-12-23T16:38:59.693Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:32.428Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.935",
+      "input": "text(await tools.exec_command({cmd:`cat problems/PC-2100/{design,ising}.md ; shasum -a 256 problems/PC-2100/{design,ising}.md`}))",
+      "returned_utc": "2026-12-23T16:39:32.483Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:37.057Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.936",
+      "input": "text(await tools.exec_command({cmd:`python3 -B - <<'PY'\nimport json,re\na=json.load(open('/work/physics-special/founding.json'))\nprint(a.keys());print(a['problems'][0].keys()); \nfor x in a['problems']:\n s=x['title']+\" \"+ str(x.get('statement'))\n if re.search('anti[- ]?concentrat|brickwork|unitary.*?design|quantum circuit|random circuit|t[-– ]design|two[-– ]design|2[-– ]design|haar[- ]random',s,re.I):print(x['no'],x['title'])\nPY`}))",
+      "returned_utc": "2026-12-23T16:39:37.441Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:38.391Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.787",
+      "input": "text(await tools.web__run({literature_search_query:[{q:'local random circuits arbitrary graph anticoncentration two-design graph sampled algebraic connectivity'},{q:'minimum cut graph sampled circuit Haar relative designs Belkin graph sampling general 2026'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:39:39.412Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:41.711Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.937",
+      "input": "text((await tools.exec_command({cmd:`python3 -B - <<'PY'\nimport json,re\na=json.load(open('/work/physics-special/founding.json'))\nfor x in a['problems']:\n if x['no'] in {2098,2100,3844,5543,8025,9180,9834}:\n  print(x['no'],x['statement'],x['still_open'],x['community_status'],str(x['community_solutions'])[:1600])\nPY`})).output)",
+      "returned_utc": "2026-12-23T16:39:41.871Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:46.087Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.938",
+      "input": "text((await tools.exec_command({cmd:`python3 -B - <<'PY'\nimport json,re\na=json.load(open('/work/physics-special/founding.json'))\nfor x in a['problems']:\n if x['no'] in {2100,3844,5543,8025,9180,9834}:\n  print(x['no'],x['statement'],x['still_open'],x.get('community_status'))\n  for y in x.get('community_solutions',[]):print(y['issue'],y['result'][:360])\nPY`})).output)",
+      "returned_utc": "2026-12-23T16:39:46.245Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:50.346Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.939",
+      "input": "text((await tools.exec_command({cmd:`python3 -B - <<'PY'\nimport json,re\na=json.load(open('/work/physics-special/founding.json'))\nfor x in a['problems']:\n if x['no'] in {8025,9180,9834}:\n  print(x['no'],x['statement'],x.get('still_open'),x.get('community_status'),x.get('sources'))\n  for y in x.get('community_solutions',[]):print(y['issue'],y['result'][:1000])\nPY`})).output)",
+      "returned_utc": "2026-12-23T16:39:50.508Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:52.755Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1964",
+      "input": "await eval(load('put'))('problems/PC-2100/iid.md',String.raw`# Arbitrary independent edge sampling\n\nIn addition to the deterministic theorem there is a positive answer to the probabilistic part of PC-2100 when **individual gates** choose pairs independently with the same distribution. We use the [parity representation](design.md) and [one-dimensional entropy inequality](ising.md). Here no degree, growth, or bounded participation hypothesis is needed.\n\n## Statement\n\nLet $p_e$ be the distribution of a single unordered pair on $n\\ge2$ sites. Let\n$$\n        \\kappa=\\min_{\\emptyset\\ne S\\subsetneq V}\n                     \\sum_{e:\\,|e\\cap S|=1}p_e>0.\n$$\nDraw pairs independently from this law and use independent Haar gates on these pairs, $q\\ge2$. For any $0<\\varepsilon\\le1$, the relative unitary two-design error in complete positivity order is at most $\\varepsilon$ after\n$$\n                   s\\ge C\\kappa^{-1}\\log(n/\\varepsilon)             \\tag{1}\n$$\ngates with an absolute constant $C$.\n\nIn the regular-connectivity question, a cut must be crossed with probability at least $1/2$ in the next $\\lceil rn\\rceil$ gates. A union bound at the minimum cut gives $\\kappa\\ge1/(2\\lceil rn\\rceil)$. Therefore (1) gives a collision threshold $s_*=O_r(n\\log n)$ and relative excess bounded by $\\exp[-2a(s-s_*)/n]$ for $s\\ge s_*$ with some $a>0$ depending only on $r$. Indeed take $B$ such that $B n\\log(n/\\varepsilon)$ suffices, $s_*=\\lceil B n\\log n\\rceil$ and $2a=1/B$. Independence of single pairs is essential to this argument. Drawing a whole layer by one random bit, as in [#303](https://github.com/OpenRSI-Foundation/physics-commons/issues/303), does not meet it.\n\n## Comparing the energies\n\nWork in either fixed parity sector with stationary measure $\\pi$. Write $H_e$ for pair heat bath and $K=\\sum_e p_e H_e$ for one averaged gate. Independence makes the full kernel $K^s$. For any real $f$ put\n$$\n  a_e=\\langle f,(I-H_e)f\\rangle_\\pi\n     =\\tfrac12\\sum_x\\pi(x)c_e(x)(f(x^e)-f(x))^2,\n$$\nwhere $x^e$ flips both endpoints and $1/10\\le c_e(x)\\le9/10$.\n\nFor **any** spanning tree of the support graph, follow the traversal in §2 of [the design proof](design.md). Use the unique tree paths between consecutive listed vertices. Each has length at most three. Each tree edge lies on at most two of these paths, because the paths are contained in the corresponding disjoint time segments of the depth-first walk and it traverses each edge twice.\n\nFor a virtual pair $uv$ in this order, write its double flip as successive double flips along its path. Every intermediate word differs from $x$ at most at the start and current vertex, so the change of variables to that word is a bijection and the ratio of stationary masses is at most nine. By Cauchy–Schwarz over at most three changes,\n$$\n   a_{uv}\\le \\tfrac32\\cdot9\n        \\sum_{e\\ {\\rm on\\ path}}\\mathbb E_\\pi(f(x^e)-f(x))^2\n       \\le270 \\sum_{e\\ {\\rm on\\ path}} a_e .\n$$\nUse (I1) for the path variables and the two-use bound on tree edges. This gives\n$$\n           \\operatorname{Ent}_\\pi(f^2)\\le300\\cdot540\n                          \\sum_{e\\ {\\rm in\\ tree}} a_e .            \\tag{2}\n$$\n\nFor this $f$, choose a minimum-cost tree for the costs $a_e$ on the support. For each $t\\ge0$ let $c_t$ count components using support edges of cost at most $t$. If $c_t>1$, summing the cut bound on those components gives\n$\\sum_{a_e>t}p_e\\ge \\kappa c_t/2$. In all cases this sum is at least $\\kappa(c_t-1)/2$. The greedy tree obtained by taking edges in increasing cost order whenever they join different components has exactly $c_t-1$ edges above $t$, simultaneously for all $t$. This count is minimal for every tree as at least that many connections are needed. Integrating gives\n$$\n       \\sum_e p_e a_e\\ge\\frac{\\kappa}{2}\n                    \\int_0^\\infty(c_t-1)\\,dt\n                  =\\frac{\\kappa}{2}\\sum_{e\\ {\\rm in\\ tree}} a_e .\n$$\nThus the generator $K-I$ obeys the entropy inequality (4) of the design proof with $C_0=324000/\\kappa$.\n\n## Discrete gate count\n\nThe argument of §4 of the design proof applied to $e^{s(K-I)}$ now gives the relative entrywise bound $\\varepsilon$ at the times (1), by splitting continuous time into two smoothing intervals and a middle interval. The matrix $K$ is a convex combination of orthogonal projections on $L^2(\\pi)$, so its spectrum lies in $[0,1]$. For every integer $s\\ge1$ we therefore have the positive-semidefinite order on that Hilbert space\n$$\n             0\\le K^s-\\Pi\\le e^{s(K-I)}-\\Pi,\n$$\nby $\\lambda^s\\le e^{s(\\lambda-1)}$ on the orthogonal complement of constants. Test the upper bound against $\\mathbf1_{\\{x\\}}/\\pi(x)$ on both sides of the inner product to obtain $0\\le K^s(x,x)/\\pi(x)-1\\le\\varepsilon$. Cauchy–Schwarz for the positive form of $K^s-\\Pi$ then gives $|K^s(x,y)/\\pi(y)-1|\\le\\varepsilon$ for all pairs in the sector. Equation (2) of the design proof turns this into the claimed channel bound.`)\ntext(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:39:52.804Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:39:56.158Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.940",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/2612.34759'},{ref_id:'https://arxiv.org/abs/2510.23726'},{ref_id:'https://arxiv.org/abs/2510.23719'},{ref_id:'https://arxiv.org/abs/2407.07754'},{ref_id:'https://arxiv.org/abs/2310.19355'}],response_length:'long'}))",
+      "returned_utc": "2026-12-23T16:39:57.364Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:40:00.697Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.941",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'Theorem 1'},{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'IV.'},{ref_id:'https://arxiv.org/pdf/2510.23726',pattern:'conjecture'}],response_length:'medium'}))",
+      "returned_utc": "2026-12-23T16:40:02.231Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:40:12.205Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.790",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2510.23726',pattern:'Conjecture'},{ref_id:'https://arxiv.org/pdf/2510.23726',pattern:'graph invariant'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:40:13.041Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:40:14.996Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.1965",
+      "text": "Beim Gegenprüfen der Erweiterung ist ein Fehler aufgefallen. Wenn jede Verbindung einzeln ausgelost wird, können einzelne Standorte ganz unberührt bleiben. Meine erste Abschätzung hatte diesen Fall übergangen. Ich korrigiere die Schranke und prüfe anschließend die gesamte Erweiterung erneut. Die veröffentlichte Fassung für feste Gitter ist davon unberührt."
+    },
+    {
+      "time_utc": "2026-12-23T16:40:15.299Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.942",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'2L'},{ref_id:'https://arxiv.org/pdf/2612.34759',pattern:'L + 1'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:40:16.228Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:40:16.634Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.791",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://arxiv.org/pdf/2510.23726',lineno:383}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:40:17.693Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:40:21.756Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.792",
+      "input": "text(await tools.web__run({find:[{ref_id:'https://arxiv.org/pdf/2510.23726',pattern:'greedy'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:40:23.395Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:41:01.391Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1967",
+      "input": "let A='problems/PC-2100/iid.md';let prev=(await tools.exec_command({cmd:\"cat \"+A})).output\nlet newText=String.raw`# Independent edge sampling, including time-dependent distributions\n\nConsider independent gate locations with an arbitrary prescribed law $p_{t,e}$ on unordered pairs at step $t$ and independent two-site Haar gates. Define\n$$\n \\kappa_t=\\min_{\\emptyset\\ne S\\subsetneq V}\n                     \\sum_{e:\\,|e\\cap S|=1}p_{t,e}.\n$$\nWe prove that the relative unitary two-design error in complete positivity order is at most $\\varepsilon\\in(0,1]$ if\n$$\n             \\sum_{t=1}^s\\kappa_t\\ge C\\log(nq/\\varepsilon)           \\tag{1}\n$$\nfor an absolute constant $C$. Here no degree, growth, or bounded participation hypothesis is needed. The bound counts individual gates. We use the [parity representation](design.md) and [one-dimensional entropy inequality](ising.md).\n\nWhen the laws are identical, the regular-connectivity question of PC-2100 requires each cut to be crossed with probability at least $1/2$ in the next $\\lceil rn\\rceil$ gates. A union bound at the minimum cut gives $\\kappa\\ge1/(2\\lceil rn\\rceil)$. Therefore (1) gives a collision threshold $s_*=O_r(n\\log(nq))$ and relative excess at most $\\exp[-2a(s-s_*)/n]$ for $s\\ge s_*$ with some $a>0$ depending only on $r$. Indeed take $B$ such that $B n\\log(nq/\\varepsilon)$ suffices, $s_*=\\lceil B n\\log(nq)\\rceil$ and $2a=1/B$. For fixed $q$ this answers the threshold question positively in the i.i.d. case. Drawing a whole layer by one random bit, as in [#303](https://github.com/OpenRSI-Foundation/physics-commons/issues/303), does not give independent draws of individual pairs.\n\nFirst insert independent local two-copy Haar twirls on every site at the circuit input. These will be removed in the final step. With these twirls the parity kernel description applies even to sites missed by the gates.\n\n`+prev.slice(prev.indexOf(\"## Comparing\"),prev.indexOf(\"## Discrete\")).replace(\"for one averaged gate. Independence makes the full kernel $K^s$.\",\"for one averaged gate, suppressing the time subscript. Independence gives the product of these kernels in chronological order. Suppose for the moment that $\\\\kappa>0$.\")+String.raw`## Discrete norm improvement for one step\n\nWrite $A_0=324000$ and $c=1/(64A_0)$. For every $p\\ge2$,\n$$\n       \\|K\\|_{p\\to p(1+c\\kappa)}\\le1,\\qquad\n       \\|K-\\Pi\\|_{2\\to2}\\le e^{-2\\kappa/A_0}.                      \\tag{3}\n$$\nThe second claim follows from the variance inequality obtained by linearizing the entropy bound, as in §4 of the design proof. Indeed $K$ is a convex combination of orthogonal projections on $L^2(\\pi)$, so its spectrum is nonnegative. Both claims are trivial when $\\kappa=0$.\n\nAssume $\\kappa>0$, $f\\ge0$, $\\pi(f^p)=1$. Set\n$u=(Kf)^p$, $v=K(f^p)$ and $d=1-\\pi(u)$. We have $0\\le u\\le v\\le4^n$ since every state has mass at least $4^{-n}$. With $g=f^{p/2}$, Jensen and $K^2\\le K$ give\n$$\n \\pi(u)\\le\\|K g\\|_2^2\\le\\langle g,K g\\rangle_\\pi,\\qquad\n \\operatorname{Ent}_\\pi(f^p)\\le A_0d/\\kappa.\n$$\nWrite $\\phi(z)=z\\log z-z+1$ with its continuous value at zero. Pointwise $\\phi(u)\\le4\\phi(v)+2(v-u)$. For $u\\ge1$ this follows by monotonicity. For $u\\le1$ use $\\phi(u)\\le(1-u)^2$ and $1-u\\le(1-v)_++\\min(1,v-u)$, with $(1-v)_+^2\\le2\\phi(v)$. Hence by Jensen,\n$$\n             \\pi\\phi(u)\\le (4A_0/\\kappa+2)d .\n$$\nLet $\\delta=c\\kappa$. Since $\\kappa\\le2/n$ by averaging singleton cuts, $\\delta\\le1/(2n)$. On $[0,4^n]$ we have\n$$\n z^{1+\\delta}-1-(1+\\delta)(z-1)\\le4\\delta\\,\\phi(z)\n$$\nby comparing second derivatives and matching at one, since $(1+\\delta)z^\\delta\\le4$. It follows that\n$$\n       \\pi(u^{1+\\delta})\\le1-(1+\\delta)d+\n                              4\\delta(4A_0/\\kappa+2)d\\le1.\n$$\nThis proves (3), by positivity also for arbitrary $f$.\n\nEach kernel is self-adjoint. In any consecutive interval with sum of minimum cut probabilities $M$, products and their adjoints map $L^2$ contractively to at least $L^{2\\exp(cM/2)}$ since $\\log(1+c\\kappa_t)\\ge c\\kappa_t/2$. Exactly as in §4 of the design proof, two outer intervals with sums at least $(2/c)\\log(n\\log4)$ suffice for $2\\to\\infty$ and $1\\to2$ norms at most $e$. A middle interval of sum at least $(A_0/2)\\log(4e^2/\\varepsilon)$ gives relative entrywise error at most $\\varepsilon/4$ for the product of the three intervals. Each interval can overshoot its threshold by at most one if taken minimally. This reasoning will be used on a suffix of the circuit.\n\n## Removing the extra input twirls\n\nFor a fixed schedule $z$ let $\\Phi_z$ be the true channel averaged over its Haar gates and $\\widetilde\\Phi_z$ the channel with extra input twirls. On every touched site that twirl is absorbed at the first touching gate. On a missed site the identity channel is bounded above in CP order by $q^4$ times its two-copy Haar twirl $\\mathcal T$. To see this, the Choi matrix of $\\mathcal T$ is $\\sum_\\pm P_\\pm^{\\mathsf T}\\otimes P_\\pm/d_\\pm$ in terms of the two one-site sectors. The identity channel has Choi vector $\\operatorname{vec}(I)=\\sum_\\pm\\operatorname{vec}(P_\\pm)$ giving its rank-one Choi matrix. The squared norm after applying the inverse square root on the support of the twirl Choi matrix is $\\sum_\\pm d_\\pm^2\\le q^4$. Cauchy–Schwarz gives the claimed order.\n\nLet $U$ be the set missed in an initial interval with sum of minimum cut probabilities $M$. The set missed in the full circuit is contained in $U$. Tensoring the preceding inequalities and using positivity gives\n$$\n      \\mathbf1_{\\{U=\\emptyset\\}}\\widetilde\\Phi_z\n          \\preceq_{\\rm CP}\\Phi_z\n          \\preceq_{\\rm CP} q^{4|U|}\\widetilde\\Phi_z .\n$$\nFor any fixed subset $S$, the probability at step $t$ that at least one endpoint belongs to it is at least $|S|\\kappa_t/2$ by counting incident edges. Independence yields\n$$\n \\Pr(S\\subseteq U)\\le e^{-|S|M/2},\\qquad\n \\mathbb E q^{4|U|}\\le(1+(q^4-1)e^{-M/2})^n\n$$\nby expanding the product over sites. For $M\\ge2\\log(16nq^4/\\varepsilon)$ we have $\\Pr(U=\\emptyset)\\ge1-\\varepsilon/4$ by a union bound and $\\mathbb E q^{4|U|}\\le e^{\\varepsilon/16}\\le1+\\varepsilon/4$.\n\nCondition on this initial schedule and use the independent suffix with the three intervals above. After averaging the suffix the twirled kernel has relative entrywise error at most $\\varepsilon/4$, because its initial rows are arbitrary probability distributions within the corresponding sector. Equation (2) of the design proof gives the same CP error for the conditional twirled channel. Averaging the sandwich over the initial schedule gives factors between $(1-\\varepsilon/4)^2$ and $(1+\\varepsilon/4)^2$, as required. All four interval thresholds and the overshoots fit in (1) for an absolute $C$.\n`;text(await tools.apply_patch('*** Begin Patch\\n*** Update File: '+A+'\\n@@\\n'+prev.trimEnd().split('\\n').map(l=>'-'+l).join('\\n')+'\\n'+newText.trimEnd().split('\\n').map(l=>'+'+l).join('\\n')+'\\n*** End Patch'));text(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:41:01.461Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:41:26.867Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1973",
+      "input": "text((await tools.web__run({open:[{ref_id:'https://arxiv.org/pdf/2510.23726',lineno:426}],response_length:'short'})).split('\\n').filter(l=>l.includes(\"lollipop\")||l.includes(\"Lollipop\")||l.includes('half')||l.includes('path')).join('\\n'));text((await tools.exec_command({cmd:\"head -22 problems/PC-2100/iid.md; date\"})).output)",
+      "returned_utc": "2026-12-23T16:41:28.151Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:41:48.967Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1974",
+      "input": "await eval(load('append'))('problems/PC-2100/iid.md',String.raw`\n## A sharp example and a worst-case consequence\n\nFor a fixed connected simple graph with $m$ edges sampled uniformly and edge connectivity $\\ell$, (1) gives $O((m/\\ell)\\log(nq/\\varepsilon))$ gates. The worst-case order over connected graphs is\n$$\n                   \\Theta(n^2\\log(nq/\\varepsilon)).\n$$\nThe upper bound follows from $m\\le n(n-1)/2$ and $\\ell\\ge1$. For a matching example take the lollipop of [Belkin, Allen and Clark, §3.4](https://arxiv.org/abs/2510.23726), a clique with a path attached and both portions of linear size. Here $m=\\Theta(n^2)$.\n\nWith computational basis product input, if $U$ is the set of sites missed by all gates, the number of possible outcomes is at most $q^{n-|U|}$. Hence the collision bound implied by a relative design requires $\\mathbb E q^{|U|}\\le 2(1+\\varepsilon)\\le4$. Jensen gives $\\mathbb E|U|\\le2$, but the linearly many degree-two sites contribute $\\Omega(n)(1-2/m)^s$ to that expectation. This forces $s=\\Omega(m\\log n)$. The leaf alone gives $q(1-1/m)^s\\le4$, forcing $\\Omega(m\\log q)$ for $q\\ge16$.\n\nFor the accuracy dependence, precompose a claimed design with the product twirl. This preserves CP inequalities and leaves the full Haar channel unchanged. Testing sector inputs and outputs in (2) of the design proof shows that the relative entrywise error of $K^s$ must be at most $\\varepsilon$. Thus $\\|K^s-\\Pi\\|_{2\\to2}\\le\\varepsilon$ by integrating that kernel bound against absolute values of unit vectors. The centered sign of the leaf is a nonzero mean-zero function. Its Rayleigh quotient under $K$ is at least $1-1/m$, since all updates away from the leaf preserve it and the remaining projection is positive semidefinite. Therefore $(1-1/m)^s\\le\\varepsilon$. Combining these lower bounds proves the stated order for all sufficiently large $n$. This concerns the order of the worst case and does not identify a unique extremal graph.`)\ntext(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-2100/README.md\n@@\n-## Two approaches\n+**Independent gate locations.** The [weighted graph argument](iid.md) also gives the requested threshold for every regularly connected i.i.d. pair law at fixed local dimension. For independent time-dependent laws we give a sufficient condition in terms of the sum of their minimum cut probabilities. For uniform sampling on a connected simple graph the worst-case gate count over graphs is $\\\\Theta(n^2\\\\log(nq/\\\\varepsilon))$ for relative unitary two-designs, attained in order by a clique with a long path attached.\n+\n+## Two approaches\n@@\n * Our earlier [measured-strip calculation](https://github.com/[redacted]/physics-commons-pc90565/blob/28785e0c476e202fc5d6d8b4b02c27bfed1e8f72/proof.md) used a sparse slice with a different spatial restriction and different boundary terms.\n+* [Qingyun Qian, #2896](https://github.com/OpenRSI-Foundation/physics-commons/issues/2896) proves the uniform complete-graph case and uses a local Choi comparison to remove extra twirls. We use this comparison as well. The weighted result uses a minimum-cost tree for each function and a discrete norm inequality. [Belkin, Allen and Clark](https://arxiv.org/abs/2510.23726) discuss the lollipop graph and the bridge.\n*** End Patch`));text(new Date().toISOString())",
+      "returned_utc": "2026-12-23T16:41:49.051Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:41:53.085Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.1975",
+      "text": "Die Korrektur berücksichtigt jetzt ausdrücklich, wie wahrscheinlich es ist, dass Standorte unberührt bleiben. Der neue Beweis deckt damit auch unabhängig ausgeloste Verbindungen ab. Für ein dichtes Teilnetz mit einer langen angehängten Kette konnte ich zusätzlich zeigen, dass die obere Schranke in der Größenordnung tatsächlich nötig ist."
+    },
+    {
+      "time_utc": "2026-12-23T16:42:55.025Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.1982",
+      "input": "text(new Date().toISOString());text((await eval(load('ghtext'))('QingyunQian/OpenProblemHunter','dccf21e79b38c20138153746292ab98d7b563821','problems/PC-009180-pair-design/proof.md','proof2896')).split('\\n').filter(l=>l.startsWith('#')).slice(0,20));text(Object.keys(load('auditheadsData')).length);text(load(\"others\"))",
+      "returned_utc": "2026-12-23T16:42:55.574Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:43:24.328Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.955",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://openrsi.foundation/openrsi-physics/commons/p/PC-003844/'},{ref_id:'https://arxiv.org/abs/2602.22692'},{ref_id:'https://doi.org/10.5281/zenodo.24670314'}],search_query:[{q:'brickwork circuits relative unitary designs exact anticoncentration lower upper matching \"two\" transfer checkerboard Ising 2026 log n multiplicative'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:43:25.493Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:43:24.986Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.808",
+      "input": "text((await tools.exec_command({cmd:\"ls -l problems/PC-2100; tail -n 40 problems/PC-2100/iid.md\"})).output)",
+      "returned_utc": "2026-12-23T16:43:25.029Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:43:29.232Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.956",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/2612.28380'}],find:[{ref_id:'https://arxiv.org/pdf/2612.28380',pattern:'complete graph'},{ref_id:'https://arxiv.org/pdf/2612.28380',pattern:'anticoncentration'}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:43:30.153Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:43:40.898Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.958",
+      "input": "text(await tools.web__run({open:[{ref_id:'https://arxiv.org/pdf/2510.23726',lineno:552}],response_length:'short'}))",
+      "returned_utc": "2026-12-23T16:43:41.670Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:43:52.127Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.809",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/design.md | head -80; cat problems/PC-2100/iid.md | head -75\"})).output)",
+      "returned_utc": "2026-12-23T16:43:52.182Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:44:04.076Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.810",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/README.md\"})).output)",
+      "returned_utc": "2026-12-23T16:44:04.118Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:44:15.802Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.811",
+      "input": "text((await tools.exec_command({cmd:\"cat problems/PC-2100/log.md\"})).output)",
+      "returned_utc": "2026-12-23T16:44:15.845Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T16:44:39.495Z",
+      "speaker": "hmf_review",
+      "event": "exec",
+      "ref": "hmf_review.813",
+      "input": "text((await tools.exec_command({cmd:\"sed -n '30,165p' problems/PC-2100/proof.md\"})).output)",
+      "returned_utc": "2026-12-23T16:44:39.537Z",
+      "output": "[output omitted]"
+    }
+  ]
+}
